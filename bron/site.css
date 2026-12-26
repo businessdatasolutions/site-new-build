@@ -1,0 +1,160 @@
+/* Idee: drie lagen. Wat de bezoeker bouwt, staat op de zwarte laag van ons.
+   Tokens uit brand-project/stylebook/shared.css. Geel staat alleen op de knop (en in het logo). */
+:root{--geel:#d4db3e;--zwart:#1a1a1a;--creme:#f5f0e6;--tekst:#1a1a1a;--zacht:#4b5563;--rand:#d1d5db;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-padding-top:1.5rem}
+body{margin:0;background:#fff;color:var(--tekst);font:400 1.125rem/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","Inter",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.baan{width:min(100% - 2.5rem,70rem);margin-inline:auto}
+a{color:inherit;text-decoration-thickness:1px;text-underline-offset:.2em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--zwart);outline-offset:3px}
+.overslaan{position:absolute;left:-99rem}.overslaan:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:2}
+h1,h2,h3,p,ol,ul,dl,dd,figure{margin:0;padding:0}
+ol,ul{list-style:none}
+.kop{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;padding-block:1.25rem}
+.merk{display:inline-flex;align-items:center;gap:.35rem;text-decoration:none;font-weight:700;font-size:1.3rem;line-height:1.12;letter-spacing:-.02em;white-space:nowrap}
+.toren{display:block;flex:none;height:4.5rem;width:auto}
+.kop nav{font-size:1rem}
+.kop nav a{text-decoration:none;padding-block:.35rem}.kop nav a:hover{text-decoration:underline}
+
+/* Eerste scherm */
+h1{font-size:clamp(2.35rem,1.6rem + 2.6vw,3rem);line-height:1.12;letter-spacing:-.025em;font-weight:700}
+h1 span{display:block}
+.vink{display:inline-block;width:.72em;height:.72em;margin-right:.32em;vertical-align:-.04em;overflow:visible}
+.vink rect{fill:none;stroke:var(--zwart);stroke-width:2}
+.vink path{fill:none;stroke:var(--zwart);stroke-width:3.6;stroke-linecap:round;stroke-linejoin:round}
+.uitleg{max-width:34rem;margin-top:1.4rem;text-wrap:pretty}
+.knop{display:inline-block;margin-top:1.75rem;padding:.85rem 1.5rem;background:var(--geel);color:var(--zwart);font-family:inherit;font-size:1em;font-weight:600;line-height:1.3;border:2px solid var(--zwart);border-radius:6px;text-decoration:none;cursor:pointer}
+.knop:hover{background:#c5cc2f}
+.eerste-kort{padding-block:clamp(1.25rem,4vw,3.5rem) clamp(2rem,4vw,3.5rem)}
+/* Drie lagen: gisteren en jij op wit, wij op zwart. Smal staat ze tussen jij en wij, breed ernaast */
+h1 .baan{display:block}h1 span{text-wrap:balance}
+.gisteren{color:var(--zacht)}
+.jij{padding-block:1rem 0}
+.wij{background:var(--zwart);color:#fff}
+h1 .wij{padding-top:1.1rem}
+div.wij{padding-top:4px;padding-bottom:clamp(3rem,10vh,6rem);margin-top:-4px}
+.wij .knop{border-color:var(--geel)}.wij .knop:hover{border-color:#c5cc2f}
+.wij :focus-visible{outline-color:#fff}
+.aha{display:block;width:clamp(12.5rem,34vw,20rem);height:auto;margin:0 auto}
+@media (min-width:68rem){
+ .eerste{position:relative}
+ .jij{padding-block:clamp(2.5rem,13vh,8rem) 1.1rem}
+ .aha{position:absolute;bottom:0;margin:0;width:min(34rem,100% - max(1.25rem,(100% - 70rem)/2) - 43rem);right:max(0rem,(100% - 78rem)/2)}
+}
+
+/* Casussen op de voorpagina: carrousel. Drie kaarten naast elkaar, twee op een tablet, één met een rand van de volgende op de telefoon */
+.carrousel-kop{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:2.75rem}
+.pijlen{display:flex;align-items:center;gap:.5rem}.pijlen[hidden]{display:none}
+.pijlen p{margin-right:.5rem;color:var(--zacht);font-size:1rem;white-space:nowrap}
+.pijlen button{width:2.75rem;height:2.75rem;padding:0;display:grid;place-items:center;background:#fff;border:2px solid var(--zwart);border-radius:6px;cursor:pointer;touch-action:manipulation}
+.pijlen button:hover{background:var(--creme)}.pijlen button:disabled{opacity:.35;cursor:default;background:#fff}
+.pijlen svg{width:1.4rem;fill:none;stroke:var(--zwart);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.kaarten{--gat:1.25rem;--zicht:1.15;display:flex;gap:var(--gat);margin-top:2rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:manipulation;scrollbar-width:none;border-radius:6px}
+.kaarten::-webkit-scrollbar{display:none}
+.kaarten>*{flex:0 0 calc((100% - var(--gat)*(var(--zicht) - 1))/var(--zicht));min-width:0;scroll-snap-align:start;display:grid}
+@media (min-width:44rem){.kaarten{--zicht:2}}
+@media (min-width:62rem){.kaarten{--zicht:3}}
+@media (prefers-reduced-motion:no-preference){.kaarten{scroll-behavior:smooth}}
+.casus{position:relative;display:grid;grid-template-rows:auto 1fr;overflow:hidden;border-radius:6px;background:var(--creme)}
+.casus>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.casus .cijfer,.casus .vlak{background:#fff;border-radius:4px}
+.casus .cijfer{position:absolute;top:.85rem;left:.85rem;padding:.45rem .75rem;font-size:1rem;line-height:1.25;text-align:center}
+.casus.change-game .cijfer{left:auto;right:.85rem}
+.casus .cijfer b{display:block;font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}
+.casus .vlak{z-index:1;display:flex;flex-direction:column;align-items:flex-start;margin:-.85rem .85rem .85rem;padding:1.15rem 1.25rem}
+.casus .vlak>p{color:var(--zacht);font-size:1rem;line-height:1.45}
+.casus .vlak>.product{display:flex;align-items:center;gap:.6rem;min-height:2.25rem;margin-bottom:.35rem;color:var(--zwart);font-size:1.15rem;font-weight:600;letter-spacing:-.01em}
+.casus .product img{display:block;height:2.25rem;width:auto}
+.casus h3{font-size:1.35rem;line-height:1.2;letter-spacing:-.015em;margin:.3rem 0 .6rem;text-wrap:balance}
+.casus h3 a{text-decoration:none}.casus h3 a::after{content:"";position:absolute;inset:0}
+.casus .lees-door{margin-top:auto;padding-top:.9rem;font-size:1rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+.casus:hover .lees-door{text-decoration-thickness:2px}
+.casus h3 a:focus-visible{outline:none}.casus:has(a:focus-visible){outline:3px solid var(--zwart);outline-offset:-3px}
+.kaarten:focus-visible{outline-offset:-3px}
+.noot{padding-block:0 3rem;color:var(--zacht)}
+/* Onze projecten: elk project even groot, zelfde stramien */
+.project{display:grid;gap:2rem;padding-block:clamp(2.5rem,5vw,4.5rem);border-top:2px solid var(--zwart)}
+.project img{display:block;width:100%;height:auto;max-width:22rem;border:2px solid var(--zwart);border-radius:6px}
+.project .wat{margin-top:.5rem;color:var(--zacht)}
+.project dl{display:grid;gap:1.4rem;margin-top:2rem;max-width:36rem}
+.project dd ul{display:grid;gap:.6rem;margin-top:.7rem;padding-left:1.2rem;list-style:disc}
+@media (min-width:56rem){.project{grid-template-columns:22rem 1fr;gap:5rem}}
+
+/* Rest van de pagina */
+section{padding-block:clamp(3.5rem,7vw,6rem)}
+.creme{background:var(--creme)}
+h2{font-size:clamp(1.65rem,1.3rem + 1.4vw,2.25rem);line-height:1.18;letter-spacing:-.02em;max-width:24em;text-wrap:balance}
+h3,dt{font-size:1.125rem;font-weight:600}
+.lees{max-width:38rem;margin-top:1.5rem}.lees p+p{margin-top:1rem}
+.door{display:inline-block;margin-top:1.25rem}
+.stappen{margin-top:2.5rem;display:grid;gap:1.9rem;counter-reset:s;max-width:44rem}
+.stappen li{counter-increment:s;padding-left:3.25rem;position:relative}
+.stappen .voordeel{margin-top:.4rem;font-weight:600}
+.stappen li::before{content:counter(s);position:absolute;left:0;top:-.3rem;font-size:2rem;line-height:1.2;font-weight:700}
+.voet{padding-block:2rem;font-size:1rem;color:var(--zacht);display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between}
+@media (max-width:47.99rem){.kop{padding-block:.9rem}body{font-size:1.0625rem}.uitleg{margin-top:1.1rem}.knop{margin-top:1.4rem}div.wij{padding-bottom:1.75rem}.carrousel{padding-top:1.5rem}.carrousel .kaarten{margin-top:1.25rem}}
+@media (max-width:24rem){.baan{width:min(100% - 2rem,70rem)}.kop{gap:.75rem}.kop nav{font-size:.9375rem}}
+
+
+/* Formulier in het slotblok */
+.idee{max-width:40rem;margin-top:1.75rem}.idee[hidden]{display:none}
+.idee label{display:block;margin-bottom:.35rem;font-weight:600}
+.idee textarea,.idee input{display:block;width:100%;min-height:3rem;padding:.7rem .85rem;font:inherit;color:inherit;background:#fff;border:2px solid var(--zwart);border-radius:6px}
+.idee textarea{resize:vertical}
+.idee .twee{display:grid;gap:1.25rem;margin-top:1.25rem}
+@media (min-width:44rem){.idee .twee{grid-template-columns:1fr 1fr}}
+.idee .val{position:absolute;left:-99rem}
+.idee .knop:disabled{opacity:.6;cursor:progress}
+.idee .fout:not(:empty){margin-top:1rem;font-weight:600}
+.dank{max-width:40rem;margin-top:1.75rem;font-size:1.35rem;font-weight:600;line-height:1.4}.dank:focus{outline:none}
+.idee .bij{margin-top:1rem;font-size:1rem;color:var(--zacht)}
+
+/* Privacyverklaring: één leeskolom */
+.privacy{padding-block:clamp(1.25rem,4vw,3.5rem) 4rem}
+.privacy>*{max-width:38rem}
+.privacy .datum{margin:.75rem 0 1.5rem;color:var(--zacht);font-size:1rem}
+.privacy section{padding-block:0;margin-top:2.5rem}
+.privacy h2{font-size:1.4rem;line-height:1.25}
+.privacy h2+*,.privacy section>*+p,.privacy section>*+ul{margin-top:.75rem}
+.privacy ul{list-style:disc;padding-left:1.25rem}.privacy li+li{margin-top:.35rem}
+.privacy a{overflow-wrap:anywhere}
+.privacy mark{background:#fde68a;color:inherit;padding:.15rem .4rem}
+
+/* Kaart links naast de werkwijze. In de HTML staat hij na de tekst, zodat op de telefoon de kop eerst komt. */
+.naast{display:grid;gap:3rem}
+.ambitiekaart{max-width:24rem;align-self:start}
+.ambitiekaart>img{aspect-ratio:1}
+.casus.ambitiekaart .vlak{padding:1.6rem 1.5rem 1.5rem}
+.ambitiekaart h3{margin:.8rem 0 1rem;font-size:1.3rem;line-height:1.45}
+.ambitiekaart h3 span{display:block}
+.ambitiekaart .vink{margin-right:.45em}
+.casus.ambitiekaart .kies{color:var(--zwart)}
+.ambitiekaart .lees-door{padding-top:1.5rem}
+.ambitiekaart a.lees-door::after{content:"";position:absolute;inset:0}
+.ambitiekaart a.lees-door:focus-visible{outline:none}
+@media (min-width:56rem){.naast{grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:clamp(2.5rem,5vw,4.5rem)}.ambitiekaart{order:-1}}
+.idee textarea::placeholder{color:var(--zacht);opacity:1}
+
+/* Uitlegpagina: per tijdgrens één deel. Cremekleurige stappen zijn van de klant. */
+.leestijd{margin-top:1.75rem}
+.uitlegdeel{padding-block:clamp(2.5rem,5vw,4rem);border-top:2px solid var(--zwart)}
+.uitlegdeel>p{max-width:38rem;margin-top:1.25rem}
+.uitlegdeel h3{margin-top:2.25rem}
+.volg{margin-top:1rem;padding:.6rem 1.1rem;font:inherit;font-weight:600;background:#fff;color:inherit;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}
+.volg[hidden]{display:none}.volg:hover{background:var(--creme)}.volg:disabled{opacity:.6;cursor:default}
+.wens{counter-reset:w;display:grid;gap:.75rem;margin-top:1.25rem}
+.wens li{counter-increment:w;padding:.9rem 1rem;border:2px solid var(--rand);border-radius:6px;font-size:1rem;line-height:1.45}
+.wens li::before{content:counter(w);display:block;font-size:1.5rem;font-weight:700;line-height:1.2;margin-bottom:.3rem}
+.wens .klant{background:var(--creme)}
+.wens .wie{display:block;font-weight:600}
+.wens .bezig{border-color:var(--zwart);box-shadow:inset 0 0 0 2px var(--zwart)}
+@media (min-width:62rem){.wens{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.winst{display:grid;gap:2rem 4rem;margin-top:2rem}.winst dd{margin-top:.4rem;max-width:32rem}
+@media (min-width:56rem){.winst{grid-template-columns:1fr 1fr}}
+.duur{display:grid;gap:1rem;max-width:44rem;margin-top:1.25rem}
+.duur li{display:grid;grid-template-columns:9.5rem 1fr;align-items:center;gap:.25rem 1rem;font-size:1rem}
+.duur .balk{display:flex;align-items:center;gap:.7rem;font-weight:600;white-space:nowrap}
+.duur .balk::before{content:"";flex:none;width:calc((100% - 6.5rem)*var(--deel));min-width:3px;height:1.4rem;background:var(--zwart);border-radius:2px}
+@media (max-width:30rem){.duur li{grid-template-columns:1fr}}
+.nietgevonden{padding-block:clamp(2rem,8vh,6rem)}.nietgevonden div+div{margin-top:3rem}.nietgevonden p{margin-top:1rem}

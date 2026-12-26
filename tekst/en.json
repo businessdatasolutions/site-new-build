@@ -1,0 +1,317 @@
+{
+ "taal": "en",
+ "andere": "nl",
+ "andere_naam": "Nederlands",
+ "overslaan": "Skip to content",
+ "titel": "You have the 10X idea, we build the system · Business Data Solutions",
+ "omschrijving": "Do you have a 10X idea? We build the agentic software system behind it. You focus on your customer and your product, not on HR or IT.",
+ "ambitie": "Your business ambition:",
+ "drie": [
+  "Biggest.",
+  "Best.",
+  "Fastest."
+ ],
+ "kies": "I'll take all three!",
+ "w_kop": "You have the idea, we build the system",
+ "a_label": [
+  "10X",
+  "your idea"
+ ],
+ "w_stappen": [
+  [
+   "Choose",
+   "We sharpen your idea: where will you be the biggest, the best and the fastest, and what will your customer notice?",
+   "Your ambition and imagination lead the way."
+  ],
+  [
+   "Build",
+   "We build your agentic software system: agents that build and test according to your plan. We start small and go live soon.",
+   "Low start-up costs and fast results."
+  ],
+  [
+   "Take over",
+   "The system and the code are yours. You continue at your own pace, with or without us.",
+   "Full autonomy and optimal flexibility."
+  ]
+ ],
+ "k_kop": "Ready to grow?",
+ "k_tekst": "Start right away! Send us your idea and get an answer within one working day from Witek ten Hove, the founder of Business Data Solutions.",
+ "k_knop": "Send your idea",
+ "formulier": {
+  "idee": "Your idea",
+  "hulp": "Which problem will you solve?\nWhat will you build?\nWhat is your ambition?",
+  "naam": "Your name",
+  "mail": "Your email address",
+  "onderwerp": "New idea from the website (English)",
+  "bezig": "Sending…",
+  "dank": "We have your idea. You will get an answer from Witek within one working day.",
+  "fout": "Your idea was not sent. Try again or email witek@businessdatasolutions.nl."
+ },
+ "voet": "Business Data Solutions · Ready to grow? Start now!",
+ "w_tekst": "We design, build and test until it works. That improves what your company can do, what it offers and how your customer experiences it.",
+ "pr_titel": "Cases · Business Data Solutions",
+ "pr_omschrijving": "What the problem was, what we built and what the result was.",
+ "pr_kop": "Cases",
+ "pr_tekst": "Each case tells you what the problem was, what we built and what the result was.",
+ "pr_koppen": [
+  "Problem",
+  "Solution",
+  "Result"
+ ],
+ "projecten": [
+  {
+   "id": "plinkie",
+   "naam": "Plinkie",
+   "wat": "Comparing private leases for electric cars",
+   "alt": "Plinkie on a phone, in Dutch: 846 electric cars from 21 providers, recalculated every night.",
+   "delen": [
+    "Lease prices are hard to compare, because each provider uses different conditions.",
+    "Every night, Plinkie converts the prices of 21 Dutch providers into one fair price.",
+    "Live after six weeks. Now more than 20 providers, 800+ cars and about 80,000 offers at the latest prices."
+   ],
+   "link": "Open plinkie.nl (in Dutch)",
+   "url": "https://plinkie.nl/",
+   "kaart": [
+    "6 weeks",
+    "",
+    "Fair lease prices, calculated again every night",
+    "Plinkie compares private lease of electric cars from 21 providers."
+   ]
+  },
+  {
+   "id": "bonnenmonster",
+   "naam": "Bonnenmonster",
+   "wat": "Receipt scanning for freelancers",
+   "alt": "Bonnenmonster on a phone, in Dutch: 48 receipts, €1,302.93 in total, split across transport, groceries, restaurants and more.",
+   "delen": [
+    "Freelancers lose receipts and spend hours on their VAT return.",
+    "You take a photo of the receipt. AI reads the shop, the date, the amount and the VAT. This also works with German, Belgian and French rates.",
+    {
+     "tekst": "Live in the Google Play Store since April 2026. Your receipts are encrypted in transit and in storage, in the EU.",
+     "functies": [
+      [
+       "Reads every item,",
+       "including the VAT."
+      ],
+      [
+       "Tracks your spending,",
+       "by category and by month."
+      ],
+      [
+       "Ready for your VAT return:",
+       "export to PDF or Excel."
+      ]
+     ]
+    }
+   ],
+   "link": "See Bonnenmonster on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.bds.bonmon",
+   "kaart": [
+    "21 weeks",
+    "to the Play Store",
+    "Never type a receipt again",
+    "Bonnenmonster reads the shop, the amount and the VAT from each receipt. Made for freelancers."
+   ]
+  },
+  {
+   "id": "change-game",
+   "naam": "Change Game",
+   "wat": "Interactive serious game with AI for students at a university of applied sciences",
+   "alt": "Image of the game, in Dutch: a 3D workplace with employees, and the difference between what Ria says and what Ria thinks.",
+   "delen": [
+    "Students learn the theory of change management, but rarely practise the conversation with employees who resist change.",
+    "A game in the browser with six AI characters in a 3D workplace. The student talks in their own words and sees afterwards what each person thought but did not say.",
+    "The game is live. After one hour, the student gets a personal report with parts of their own game."
+   ],
+   "kaart": [
+    "1 day",
+    "",
+    "Practise the talk that you want to put off",
+    "Interactive serious game with AI for students at a university of applied sciences."
+   ]
+  }
+ ],
+ "h1": [
+  "What was impossible yesterday,",
+  "you build today.",
+  "We keep it running."
+ ],
+ "knop": "See how we do it",
+ "uitleg": "With an AI system that does the work, so that you can focus fully on your customer and your product.",
+ "c_kop": "From idea to live",
+ "c_link": "Read the case",
+ "pr_noot": "Plinkie and Bonnenmonster are products of Business Data Solutions.",
+ "cr": [
+  "carousel",
+  "slide",
+  "of",
+  "Previous case",
+  "Next case"
+ ],
+ "privacy": {
+  "kop": "Privacy statement",
+  "titel": "Privacy statement · Business Data Solutions",
+  "omschrijving": "Which data Business Data Solutions gets from you, how we use it and what your rights are.",
+  "datum": "Last changed on 26 December 2026",
+  "link": "Privacy statement",
+  "bij": "We use your data to answer you. Read the",
+  "intro": "When you send us your idea, we get your data. This page tells you what we do with it. We do not sell it and we do not use it for advertising.",
+  "delen": [
+   [
+    "Who is responsible?",
+    [
+     "Business Data Solutions is responsible for your data. If you have a question, email Witek ten Hove at witek@businessdatasolutions.nl.",
+     "Address: Maria van Bourgondiestraat 10, 5371 ET Ravenstein, the Netherlands. Chamber of Commerce (KvK) number: 78335779."
+    ]
+   ],
+   [
+    "Which data do we get?",
+    [
+     [
+      "From the form: your idea, your name and your email address.",
+      "If you email us: your email address and what you write in your message.",
+      "If you visit the site: your IP address. Our web host keeps it for security."
+     ],
+     "You do not have to fill in anything. But without your email address we cannot answer you. Do not put confidential information in your first message."
+    ]
+   ],
+   [
+    "How do we use it?",
+    [
+     "We use your idea, name and email address to answer you and to discuss if we can build something for you. We may do this because you ask us to, and because it is necessary for a possible contract (Article 6(1)(b) of the GDPR).",
+     "Your IP address is processed to keep the site secure. That is our legitimate interest (Article 6(1)(f) of the GDPR).",
+     "We do not make automated decisions about you."
+    ]
+   ],
+   [
+    "Who else gets your data?",
+    [
+     "We use these services:",
+     [
+      "Formspree receives what you enter in the form and sends it to us.",
+      "Google provides our email.",
+      "GitHub hosts this site and records the IP address of visitors."
+     ],
+     "These services can process your data outside the European Union. Formspree uses servers in the United States.",
+     "Google and GitHub take part in the EU-US Data Privacy Framework. This is an agreement between the EU and the United States on the protection of data.",
+     "Formspree promises appropriate protection in its privacy policy, but does not name a specific safeguard. If you do not want your data to go through Formspree, email us at witek@businessdatasolutions.nl."
+    ]
+   ],
+   [
+    "How long do we keep it?",
+    [
+     "If there is no contract, we delete your message no later than twelve months after our last contact. We do this in our email and at Formspree. If you become a customer, we keep what is necessary for the work and for legal record-keeping."
+    ]
+   ],
+   [
+    "Does this site use cookies?",
+    [
+     "No. This site does not set cookies and does not measure your visit. It has links to other sites, such as Plinkie and Google Play. Their own rules apply there."
+    ]
+   ],
+   [
+    "What are your rights?",
+    [
+     "You can ask us to:",
+     [
+      "show you your data",
+      "correct or delete it",
+      "limit how we use it",
+      "transfer it to you or to someone else"
+     ],
+     "You can also object to the use of your data. Email witek@businessdatasolutions.nl. You will get an answer within one month.",
+     "If you do not agree with us, you can file a complaint with the Dutch data protection authority (Autoriteit Persoonsgegevens) at autoriteitpersoonsgegevens.nl."
+    ]
+   ],
+   [
+    "Can this statement change?",
+    [
+     "Yes. If the site or the services that we use change, we update this text. The date at the top then changes too."
+    ]
+   ]
+  ],
+  "cookies_proef": "This site does not set cookies. At the moment we compare two versions of the homepage. Your browser remembers which version you saw and which steps are already counted. For each version we count how many visitors see the page, click the button and send an idea. If you send an idea, we also see which version you saw. The site has links to other sites, such as Plinkie and Google Play. Their own rules apply there."
+ },
+ "knop_naar": "#werkwijze",
+ "u_link": "agentic software system",
+ "uitlegpagina": {
+  "titel": "What is an agentic software system? · Business Data Solutions",
+  "omschrijving": "A team of AI agents builds, tests and maintains your product. Read in 3 minutes what it is and what you get from it.",
+  "kop": "A team of AI agents builds your idea",
+  "wat": [
+   "An agentic software system is a team of AI agents that builds, tests and maintains your product. You decide what comes next. The agents do the work.",
+   "An AI agent is software that takes its own steps towards a goal. A chatbot gives you an answer. An agent does the work and checks the result."
+  ],
+  "wens_kop": "How one wish becomes real",
+  "wens_tekst": "An example from Plinkie, our comparison site for private car lease.",
+  "volg": "Follow the wish",
+  "weer": "Play again",
+  "wens": [
+   [
+    "You",
+    "ask: \"Let visitors sort by driving range.\""
+   ],
+   [
+    "Agents",
+    "make a plan and build it."
+   ],
+   [
+    "Agents",
+    "test if it works."
+   ],
+   [
+    "You",
+    "look at it and approve it."
+   ],
+   [
+    "Live:",
+    "your customers use it."
+   ]
+  ],
+  "winst": [
+   [
+    "Your idea goes live soon",
+    "We start small. Your customers use the first version and you see what they think of it."
+   ],
+   [
+    "You have time for your customer",
+    "The agents build, test and update. You talk to customers and decide what makes your product better."
+   ],
+   [
+    "Your money goes to growth",
+    "You invest in a better product and a better customer experience. For each new wish, you give the agents a new task."
+   ],
+   [
+    "It is yours",
+    "You own the system and the code. You continue at your own pace, with or without us."
+   ]
+  ],
+  "duur_kop": "How fast we went from idea to live",
+  "duur": [
+   [
+    "Change Game",
+    "1 day",
+    1
+   ],
+   [
+    "Plinkie",
+    "6 weeks",
+    42
+   ],
+   [
+    "Bonnenmonster",
+    "21 weeks",
+    147
+   ]
+  ],
+  "casussen": "Read the cases",
+  "oplevert": [
+   "What do you get from it?",
+   "3 minutes"
+  ]
+ },
+ "niet_gevonden": [
+  "This page does not exist",
+  "Go to the homepage"
+ ]
+}

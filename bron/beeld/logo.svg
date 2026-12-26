@@ -1,0 +1,16 @@
+<svg width="32" height="32" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="t d">
+  <title id="t">Business Data Solutions — Vuurtoren Scheveningen</title>
+  <desc id="d">Silhouet van de Vuurtoren van Scheveningen — getapeerde schacht, uitstekende galerij, lantaarn met koepelkap en spits, verlicht raam, plus twee chartreuse chevron-stralen.</desc>
+  <g fill="#1a1a1a">
+    <polygon points="9,29 11,10 17,10 19,29"/>
+    <polygon points="8,8.5 20,8.5 19,10 9,10"/>
+    <rect x="11" y="5" width="6" height="3.5"/>
+    <path d="M10.5 5 Q10.5 1.5 14 1.5 Q17.5 1.5 17.5 5 Z"/>
+    <rect x="13.5" y="0" width="1" height="1.8"/>
+  </g>
+  <rect x="13" y="6" width="2" height="2" fill="#d4db3e"/>
+  <g stroke="#d4db3e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M21 4 L26 7 L21 10"/>
+    <path d="M26 4 L31 7 L26 10"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "actief": null,
+  "meetadres": null,
+  "proeven": {
+    "T1": {
+      "deel": "kop",
+      "b": {
+        "nl": {"h1": ["", "Jij hebt het 10X-idee.", "Wij bouwen het systeem erachter."]},
+        "en": {"h1": ["", "You have the 10X idea.", "We build the system behind it."]}
+      }
+    },
+    "T2": {
+      "deel": "knop",
+      "b": {
+        "nl": {"knop": "Stuur je idee", "knop_naar": "#kennismaken"},
+        "en": {"knop": "Send your idea", "knop_naar": "#kennismaken"}
+      }
+    },
+    "T3": {
+      "deel": "uitleg",
+      "b": {
+        "nl": {"uitleg": "Met AI-agents die je product bouwen, zodat jij je volop richt op je klant."},
+        "en": {"uitleg": "With AI agents that build your product, so that you can focus fully on your customer."}
+      }
+    }
+  }
+}

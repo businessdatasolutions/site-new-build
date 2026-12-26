@@ -1,0 +1,11 @@
+# Alleen lokaal: interne stukken, bronbeelden en oude ontwerpen
+/docs/
+/archief/
+/media/
+/3d-bonnenmonster/
+/hypotheses.md
+/.vscode/
+# Wordt gebouwd
+/uit/
+__pycache__/
+.DS_Store
