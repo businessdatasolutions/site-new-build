@@ -154,7 +154,19 @@ def ambitiekaart(t, basis):
     drie = " ".join(f"<span>{VINK}{e(w)}</span>" for w in t["drie"])
     return (f'<aside class="casus ambitiekaart"><img src="{basis}beeld/ambitie.webp" width="1000" height="1000" loading="lazy" alt="">'
             f'<p class="cijfer"><b>{groot}</b>{klein and " " + klein}</p><div class="vlak"><h3>{drie}</h3>'
-            f'<p class="kies">{e(t["kies"])}</p><a class="lees-door" href="#kennismaken">{e(t["k_knop"])}</a></div></aside>')
+            f'<p class="kies">{e(t["kies"])}</p><a class="knop" href="#kennismaken">{e(t["k_knop"])}</a></div></aside>')
+
+
+def nu_nieuw(t, uitleg):
+    """Vraag onder de casussen: de webshop uit de demo, nu in kleur en nieuw nog leeg. De link gaat naar de demo."""
+    w, d = json.loads((HIER / "webshop.json").read_text()), t["uitlegpagina"]["demo"]
+    kop, tekst, knop = map(e, t["c_vraag"])
+    def winkel(naam, balk="", kleur=None):
+        stukken = "".join(f'<li><div class="stof"><i class="{p["vorm"]}" style="--kleur:{w["kleuren"][kleur or p["kleuren"][0]]}"></i></div></li>' for p in w["producten"])
+        return f'<div class="winkel{" leegstaand" if balk else ""}"><p class="raam"><u></u><u></u><u></u><span>{e(naam)}</span></p><div class="etalage">{balk}<ul>{stukken}</ul></div></div>'
+    balk = f'<p class="balkje">{"<i></i>" * len(w["kleuren"])}</p>'
+    return (f'<div class="nunieuw"><div><h2>{kop}</h2><p>{tekst}</p><a class="hoofd" href="{uitleg}#demo">{knop}</a></div>'
+            f'<div class="twee" aria-hidden="true">{winkel(d["nu"])}{winkel(d["nieuw"], balk, "wit")}</div></div>')
 
 
 def voorpagina(t):
@@ -170,7 +182,8 @@ def voorpagina(t):
     return omhulsel(t, 0, t["titel"], t["omschrijving"], f"""<div class="eerste">{eerste(t)}</div>
 <section id="bewijs" class="carrousel" aria-roledescription="{soort}" aria-labelledby="casussen"><div class="baan"><div class="carrousel-kop"><h2 id="casussen">{e(t['c_kop'])}</h2>
 <div class="pijlen" hidden><p role="status"></p><button type="button" aria-label="{terug}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button><button type="button" aria-label="{verder}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button></div></div>
-<div class="kaarten" role="group" aria-labelledby="casussen">{kaarten}</div></div></section>
+<div class="kaarten" role="group" aria-labelledby="casussen">{kaarten}</div>
+{nu_nieuw(t, uitleg)}</div></section>
 <section id="werkwijze"><div class="baan naast"><div><h2>{e(t['w_kop'])}</h2><p class="lees">{e(t['w_tekst'])}</p><ol class="stappen">{stappen}</ol></div>{ambitiekaart(t, basis)}</div></section>""")
 
 
@@ -242,7 +255,7 @@ def uitlegpagina(t):
     tijden = f'<p class="leestijd"><a href="#oplevert">{e(winst)} ({e(drie)})</a></p>'
     return omhulsel(t, 3, u["titel"], u["omschrijving"],
                     f'<div class="eerste-kort baan">{deel1[0]}{tijden}</div>'
-                    f'<div class="baan"><section class="uitlegdeel demo">{deel1[1]}{demo}<ol class="wens">{stappen}</ol></section>'
+                    f'<div class="baan"><section class="uitlegdeel demo" id="demo">{deel1[1]}{demo}<ol class="wens">{stappen}</ol></section>'
                     f'<section class="uitlegdeel" id="oplevert">{deel2}<a class="door" href="{basis}{pad(t["taal"])[1]}">{e(u["casussen"])}</a></section></div>')
 
 

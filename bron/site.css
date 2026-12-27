@@ -132,9 +132,8 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .ambitiekaart h3 span{display:block}
 .ambitiekaart .vink{margin-right:.45em}
 .casus.ambitiekaart .kies{color:var(--zwart)}
-.ambitiekaart .lees-door{padding-top:1.5rem}
-.ambitiekaart a.lees-door::after{content:"";position:absolute;inset:0}
-.ambitiekaart a.lees-door:focus-visible{outline:none}
+.ambitiekaart .knop{align-self:start;margin-top:1.5rem}
+.ambitiekaart .knop::after{content:"";position:absolute;inset:0}
 @media (min-width:56rem){.naast{grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:clamp(2.5rem,5vw,4.5rem)}.ambitiekaart{order:-1}}
 .idee textarea::placeholder{color:var(--zacht);opacity:1}
 
@@ -244,3 +243,15 @@ h3,dt{font-size:1.125rem;font-weight:600}
 ::view-transition-group(winkel){animation-duration:.6s}
 ::view-transition-old(winkel),::view-transition-new(winkel){height:100%;object-fit:cover;object-position:top}
 @media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}
+
+/* Vraag onder de casussen: de webshop uit de demo, nu en nieuw. De foto's staan hier, want url() telt vanaf dit bestand. */
+.nunieuw{position:relative;display:grid;gap:1.75rem;margin-top:1.25rem;padding:clamp(1.25rem,3.5vw,2.75rem);background:var(--creme);border-radius:6px}
+.nunieuw h2{text-wrap:balance}.nunieuw h2+p{margin-top:.9rem}
+.nunieuw .hoofd{display:inline-block;margin-top:1.5rem;padding:.75rem 1.4rem;text-decoration:none}.nunieuw .hoofd::after{content:"";position:absolute;inset:0}
+.nunieuw .twee{align-items:stretch}
+.nunieuw .etalage ul{grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem}
+@container (max-width:13rem){.nunieuw .etalage ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.nunieuw .stof i{background:linear-gradient(var(--kleur),var(--kleur)),var(--foto) center/contain no-repeat;background-blend-mode:multiply;mask:var(--foto) center/contain no-repeat}
+.nunieuw .shirt{--foto:url(beeld/kleding/shirt.webp)}.nunieuw .trui{--foto:url(beeld/kleding/trui.webp)}.nunieuw .broek{--foto:url(beeld/kleding/broek.webp)}.nunieuw .jurk{--foto:url(beeld/kleding/jurk.webp)}.nunieuw .jas{--foto:url(beeld/kleding/jas.webp)}.nunieuw .rok{--foto:url(beeld/kleding/rok.webp)}.nunieuw .heren{--foto:url(beeld/kleding/heren.webp)}
+.leegstaand{border:2px dashed var(--zwart)}.leegstaand .balkje i{border:1.5px dashed var(--zwart)}.leegstaand .stof{opacity:.38}
+@media (min-width:62rem){.nunieuw{grid-template-columns:minmax(0,20rem) minmax(0,1fr);align-items:center;gap:2.75rem}}
