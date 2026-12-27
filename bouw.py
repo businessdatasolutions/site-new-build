@@ -101,7 +101,8 @@ def omhulsel(t, soort, titel, omschrijving, inhoud):
 <a class="overslaan" href="#inhoud">{e(t['overslaan'])}</a>
 <header class="kop baan">
 <a class="merk" href="{thuis}">{TOREN}<span>Business <br>Data <br>Solutions</span></a>
-<nav><a href="{ander}" lang="{t['andere']}" hreflang="{t['andere']}">{e(t['andere_naam'])}</a></nav>
+<p class="voor">{" <br>".join(map(e, t["voor_wie"]))}</p>
+<nav><a href="{ander}" lang="{t['andere']}" hreflang="{t['andere']}" aria-label="{e(t['andere_naam'])} ({t['andere'].upper()})"><span class="lang">{e(t['andere_naam'])}</span><span class="kort">{t['andere'].upper()}</span></a></nav>
 </header>
 <main id="inhoud">
 {inhoud}
