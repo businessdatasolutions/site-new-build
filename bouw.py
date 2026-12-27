@@ -142,10 +142,10 @@ def merk(p, basis):
 
 
 def kaart(p, basis, casussen, lees):
-    """Eén casus als kaart: foto, cijfer en tekstvlak. De link in de kop maakt de hele kaart klikbaar."""
-    cijfer, label, kop, tekst = map(e, p["kaart"])
-    return (f'<article class="casus {p["id"]}"><img src="{basis}beeld/casus-{p["id"]}.webp" width="1200" height="900" loading="lazy" alt="">'
-            f'<p class="cijfer"><b>{cijfer}</b>{label and " " + label}</p><div class="vlak"><p class="product">{merk(p, basis)}</p><h3><a href="{casussen}#{p["id"]}">{kop}</a></h3>'
+    """Eén casus: de bouwtijd, met daaronder de kaart met foto en tekstvlak. De link in de kop maakt de hele kaart klikbaar."""
+    tijd, aanloop, kop, tekst = map(e, p["kaart"])
+    return (f'<p class="tijd"><span>{aanloop}</span> {tijd}</p><article class="casus"><img src="{basis}beeld/casus-{p["id"]}.webp" width="1200" height="900" loading="lazy" alt="">'
+            f'<div class="vlak"><p class="product">{merk(p, basis)}</p><h3><a href="{casussen}#{p["id"]}">{kop}</a></h3>'
             f'<p>{tekst}</p><span class="lees-door" aria-hidden="true">{e(lees)}</span></div></article>')
 
 

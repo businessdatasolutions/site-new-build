@@ -52,9 +52,12 @@ div.wij{padding-top:4px;padding-bottom:clamp(3rem,10vh,6rem);margin-top:-4px}
 .pijlen button{width:2.75rem;height:2.75rem;padding:0;display:grid;place-items:center;background:#fff;border:2px solid var(--zwart);border-radius:6px;cursor:pointer;touch-action:manipulation}
 .pijlen button:hover{background:var(--creme)}.pijlen button:disabled{opacity:.35;cursor:default;background:#fff}
 .pijlen svg{width:1.4rem;fill:none;stroke:var(--zwart);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
-.kaarten{--gat:1.25rem;--zicht:1.15;display:flex;gap:var(--gat);margin-top:2rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:manipulation;scrollbar-width:none;border-radius:6px}
+.kaarten{--gat:1.25rem;--zicht:1.15;display:flex;gap:var(--gat);margin-top:2rem;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;touch-action:manipulation;scrollbar-width:none}
 .kaarten::-webkit-scrollbar{display:none}
-.kaarten>*{flex:0 0 calc((100% - var(--gat)*(var(--zicht) - 1))/var(--zicht));min-width:0;scroll-snap-align:start;display:grid}
+.kaarten>*{flex:0 0 calc((100% - var(--gat)*(var(--zicht) - 1))/var(--zicht));min-width:0;scroll-snap-align:start;display:grid;grid-template-rows:auto 1fr}
+/* De bouwtijd: groot maar licht boven de kaart, zonder vlak of kleur */
+.tijd{padding-bottom:.8rem;font-size:clamp(2.6rem,2rem + 1.6vw,3.25rem);font-weight:300;line-height:1.05;letter-spacing:-.035em}
+.tijd span{display:block;margin-bottom:.15rem;font-size:1rem;font-weight:400;line-height:1.4;letter-spacing:0;color:var(--zacht)}
 @media (min-width:44rem){.kaarten{--zicht:2}}
 @media (min-width:62rem){.kaarten{--zicht:3}}
 @media (prefers-reduced-motion:no-preference){.kaarten{scroll-behavior:smooth}}
@@ -62,7 +65,6 @@ div.wij{padding-top:4px;padding-bottom:clamp(3rem,10vh,6rem);margin-top:-4px}
 .casus>img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .casus .cijfer,.casus .vlak{background:#fff;border-radius:4px}
 .casus .cijfer{position:absolute;top:.85rem;left:.85rem;padding:.45rem .75rem;font-size:1rem;line-height:1.25;text-align:center}
-.casus.change-game .cijfer{left:auto;right:.85rem}
 .casus .cijfer b{display:block;font-size:1.35rem;line-height:1.15;letter-spacing:-.02em}
 .casus .vlak{z-index:1;display:flex;flex-direction:column;align-items:flex-start;margin:-.85rem .85rem .85rem;padding:1.15rem 1.25rem}
 .casus .vlak>p{color:var(--zacht);font-size:1rem;line-height:1.45}
