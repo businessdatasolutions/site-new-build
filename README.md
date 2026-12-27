@@ -6,6 +6,7 @@ Live: https://businessdatasolutions.github.io/site-new-build/
 - Bouwen: `python3 bouw.py`
 - Bekijken: `python3 bekijk.py`, daarna http://127.0.0.1:8766/ (Engels: /en/)
 - Tekst: `tekst/nl.json` en `tekst/en.json`. Vorm: `bron/`. Wijzig `uit/` nooit met de hand.
+- Voor wie de site is: `voor_wie` in beide taalbestanden, in drie regels. Staat naast het logo op elke pagina, behalve de 404.
 - Casus toevoegen: één blok onder `projecten` in beide taalbestanden, plus `bron/beeld/<id>.webp` (780 × 984) en `bron/beeld/casus-<id>.webp` (1200 × 900).
 - Formulier: gaat naar Formspree (`FORMSPREE` in `bouw.py`).
 - Tekst tussen `[[ ]]` in de privacyverklaring is nog niet af. De bouw stopt dan.
