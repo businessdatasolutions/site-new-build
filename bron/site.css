@@ -139,8 +139,8 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .idee textarea::placeholder{color:var(--zacht);opacity:1}
 
 /* Uitlegpagina: per tijdgrens één deel. Cremekleurige stappen zijn van de klant. */
-.leestijd{margin-top:1.75rem}
 .uitlegdeel{padding-block:clamp(2.5rem,5vw,4rem);border-top:2px solid var(--zwart)}
+.uitlegdeel.demo{padding-top:0;border-top:0;scroll-margin-top:1.5rem}
 .uitlegdeel>p{max-width:38rem;margin-top:1.25rem}
 .uitlegdeel h3{margin-top:2.25rem}
 .volg{margin-top:1rem;padding:.6rem 1.1rem;font:inherit;font-weight:600;background:#fff;color:inherit;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}
@@ -163,7 +163,7 @@ h3,dt{font-size:1.125rem;font-weight:600}
 
 
 /* Demo met de webshop. Knoppen in de demo zijn zwart of wit: geel staat alleen op 'Stuur je idee'. */
-.uitlegdeel .stap{margin-top:2rem;font-size:1.35rem;line-height:1.25;letter-spacing:-.015em;text-wrap:balance}
+.uitlegdeel .stap{font-size:1.35rem;font-weight:600;max-width:none;line-height:1.25;letter-spacing:-.015em;text-wrap:balance}
 .bediening{display:flex;flex-wrap:wrap;gap:.6rem;min-height:3.25rem;margin-top:.9rem}
 .bediening .volg,.hoofd{margin:0;min-height:3rem;padding:.6rem 1.25rem}
 .hoofd{font:inherit;font-weight:600;background:var(--zwart);color:#fff;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}

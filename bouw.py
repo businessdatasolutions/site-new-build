@@ -230,33 +230,31 @@ def webshopdemo(t, basis):
     if len(d["boom"]) != len(w["bladeren"]) or len(d["producten"]) != len(w["producten"]) or d["kleuren"].keys() != w["kleuren"].keys() or len(d["spel"]) != len(w["klok"]["spel"]):
         raise SystemExit(f"De demo ({t['taal']}) past niet bij webshop.json: ideeën, producten, kleuren of spel")
     data = json.dumps(w | {"tekst": d, "basis": basis, "stukken": stukken, "knop": t["k_knop"]}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-    html = (f'<script type="application/json">{data}</script><div class="speel" hidden><h3 class="stap" role="status"></h3>'
+    html = (f'<script type="application/json">{data}</script><div class="speel" hidden><h2 class="stap" role="status"></h2>'
             f'<div class="bediening"><p class="wacht" hidden><i></i><span></span></p><button type="button" class="hoofd"></button><button type="button" class="volg pauze"></button><button type="button" class="volg resultaat">{e(d["resultaat"])}</button></div>'
             '<div class="toneel"></div></div>')
     return html, " ".join([*(d["stappen"][i] for i in (0, 1, 4, 5)), d["idee"][0], d["opdracht"]])
 
 
 def uitlegpagina(t):
-    """Wat het is en wat het oplevert, elk binnen een woordbudget. Het deel over de investering volgt als er bedragen zijn."""
+    """De demo en wat het oplevert, elk binnen een woordbudget. Het deel over de investering volgt als er bedragen zijn."""
     u, basis = t["uitlegpagina"], "../" * pad(t["taal"])[3].count("/")
-    winst, drie = u["oplevert"]
+    winst = u["oplevert"]
     klant = u["wens"][0][0]
     stappen = "".join(f'<li{" class=klant" if a == klant else ""}><span class="wie">{e(a)}</span> {e(b)}</li>' for a, b in u["wens"])
     langst = max(d for *_, d in u["duur"])
     demo, zelf = webshopdemo(t, basis)
-    deel1 = (f'<h1>{e(u["kop"])}</h1>' + "".join(f'<p class="uitleg">{e(a)}</p>' for a in u["wat"]),
-             f'<h2>{e(u["wens_kop"])}</h2><p>{e(u["wens_tekst"])}</p>')
+    deel1 = f'<h1>{e(u["kop"])}</h1><p class="uitleg">{e(u["wens_tekst"])}</p>'
     deel2 = (f'<h2>{e(winst)}</h2><dl class="winst">' + "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in u["winst"]) + "</dl>"
              f'<h3>{e(u["duur_kop"])}</h3><ul class="duur">'
              + "".join(f'<li>{e(a)} <span class="balk" style="--deel:{d / langst:.3f}">{e(b)}</span></li>' for a, b, d in u["duur"]) + "</ul>")
     tel = lambda h: len(re.sub(r"<[^>]+>", " ", h).split())
-    een_w = tel(" ".join(deel1) + zelf); drie_w = een_w + tel(deel2)
+    een_w = tel(deel1 + zelf); drie_w = een_w + tel(deel2)
     if een_w > WOORDEN[0] or drie_w > WOORDEN[1]:
         raise SystemExit(f"Uitlegpagina ({t['taal']}) is te lang: {een_w} en {drie_w} woorden, hoogstens {WOORDEN}")
-    tijden = f'<p class="leestijd"><a href="#oplevert">{e(winst)} ({e(drie)})</a></p>'
     return omhulsel(t, 3, u["titel"], u["omschrijving"],
-                    f'<div class="eerste-kort baan">{deel1[0]}{tijden}</div>'
-                    f'<div class="baan"><section class="uitlegdeel demo" id="demo">{deel1[1]}{demo}<ol class="wens">{stappen}</ol></section>'
+                    f'<div class="eerste-kort baan">{deel1}</div>'
+                    f'<div class="baan"><section class="uitlegdeel demo" id="demo">{demo}<ol class="wens">{stappen}</ol></section>'
                     f'<section class="uitlegdeel" id="oplevert">{deel2}<a class="door" href="{basis}{pad(t["taal"])[1]}">{e(u["casussen"])}</a></section></div>')
 
 

@@ -242,14 +242,9 @@
  "knop_naar": "#werkwijze",
  "u_link": "agentic softwaresysteem",
  "uitlegpagina": {
-  "titel": "Wat is een agentic softwaresysteem? · Business Data Solutions",
-  "omschrijving": "Een team van AI-agents bouwt, test en onderhoudt jouw product. Lees in 3 minuten wat het is en wat het je oplevert.",
+  "titel": "Een team van AI-agents bouwt jouw idee · Business Data Solutions",
+  "omschrijving": "Een team van AI-agents bouwt, test en onderhoudt jouw product. Zie hoe dat gaat en wat het je oplevert.",
   "kop": "Een team van AI-agents bouwt jouw idee",
-  "wat": [
-   "Een agentic softwaresysteem is een team van AI-agents dat jouw product bouwt, test en bijhoudt. Jij bepaalt wat er komt. De agents doen het werk.",
-   "Een AI-agent is software die zelf stappen zet naar een doel. Een chatbot geeft je een antwoord. Een agent voert het werk uit en controleert het resultaat."
-  ],
-  "wens_kop": "Zo wordt één wens werkelijkheid",
   "wens_tekst": "Stel: je verkoopt kleding in je eigen webshop en je krijgt een idee voor een nieuwe functie.",
   "wens": [
    ["Jij", "geeft de opdracht: \"Maak een kleurenbalk met alle kleuren van al mijn producten. Klikt een klant op een kleur, dan ziet hij alle kleding in die kleur.\""],
@@ -375,7 +370,7 @@
   "duur_kop": "Zo snel waren wij van idee tot live",
   "duur": [["Change Game", "1 dag", 1], ["Plinkie", "6 weken", 42], ["Bonnenmonster", "21 weken", 147]],
   "casussen": "Lees de casussen",
-  "oplevert": ["Wat levert het je op?", "3 minuten"]
+  "oplevert": "Wat levert het je op?"
  },
  "niet_gevonden": [
   "Deze pagina bestaat niet",
