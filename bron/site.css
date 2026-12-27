@@ -142,7 +142,7 @@ h3,dt{font-size:1.125rem;font-weight:600}
 
 /* Uitlegpagina: per tijdgrens één deel. Cremekleurige stappen zijn van de klant. */
 .uitlegdeel{padding-block:clamp(2.5rem,5vw,4rem);border-top:2px solid var(--zwart)}
-.uitlegdeel.demo{padding-top:0;border-top:0;scroll-margin-top:1.5rem}
+.uitlegdeel.demo{padding-top:0;border-top:0}
 .uitlegdeel>p{max-width:38rem;margin-top:1.25rem}
 .uitlegdeel h3{margin-top:2.25rem}
 .volg{margin-top:1rem;padding:.6rem 1.1rem;font:inherit;font-weight:600;background:#fff;color:inherit;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}
@@ -170,7 +170,6 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .bediening .volg,.hoofd{margin:0;min-height:3rem;padding:.6rem 1.25rem}
 .hoofd{font:inherit;font-weight:600;background:var(--zwart);color:#fff;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}
 .hoofd:hover{background:#3a3a3a}.hoofd[hidden]{display:none}
-[data-stap="9"] .hoofd{background:#fff;color:inherit}[data-stap="9"] .hoofd:hover{background:var(--creme)}
 .wacht{position:relative;display:flex;align-items:center;min-width:min(100%,17rem);min-height:3rem;padding:.6rem 1.25rem;overflow:hidden;background:#fff;border:2px solid var(--zwart);border-radius:6px;font-weight:600}
 .wacht[hidden]{display:none}.wacht span{position:relative}
 .wacht i{position:absolute;inset:0;background:linear-gradient(#d9d3c4,#d9d3c4) left/calc(var(--vul,0)*100%) 100% no-repeat}
@@ -244,17 +243,27 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .paskamer fieldset+fieldset,.keuzes{margin-top:1rem}
 @container (min-width:40rem){.paskamer{grid-template-columns:minmax(0,20rem) minmax(0,1fr);align-items:center;gap:2rem}}
 
-/* De boom past met kop en knop in het venster: de breedte volgt uit de hoogte die overblijft. Onderaan valt een stuk stam weg (1110 van 1208). */
-.boom{container:boom/inline-size;overflow:hidden}
-.boom>div{--past:calc((100svh - 12rem)*1600/1110);container-type:inline-size;position:relative;left:50%;transform:translateX(-50%);width:clamp(50rem,var(--past),100%);aspect-ratio:1600/1110;overflow:hidden}
+/* Slot van de demo: titel, belofte en knoppen in één kolom links, de boom rechts. De bediening doet mee in hetzelfde raster. */
+[data-stap="9"] .speel{display:grid;grid-template:"stap stap" "slot slot" "knop weer" "boom boom"/auto 1fr;align-items:center;column-gap:1.5rem;padding:clamp(.75rem,2.5vw,2rem);background:var(--creme);border-radius:6px}
+[data-stap="9"] .toneel{display:contents}
+[data-stap="9"] .stap{grid-area:stap}
+[data-stap="9"] .bediening{grid-area:weer;min-height:0;margin:0}
+[data-stap="9"] .hoofd,[data-stap="9"] .hoofd:hover{padding:.6rem 0;background:none;color:inherit;border:0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.25em}
+[data-stap="9"] .hoofd:hover{text-decoration-thickness:2px}
+.slot{grid-area:slot;margin:.6rem 0 1.5rem;font-size:clamp(1.9rem,1.2rem + 2.4vw,2.75rem);font-weight:700;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+.slotknop{grid-area:knop}.slotknop .knop{margin:0;white-space:nowrap}
+.boom{grid-area:boom;min-width:0;margin-top:1.25rem;overflow:hidden}
+.boom>div{container-type:inline-size;position:relative;aspect-ratio:1600/1209}
 .boom img{display:block;width:100%;height:auto}
-.boom li{position:absolute;transform:translate(-50%,-50%);font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
-.boom .g{font-size:1.65cqw}.boom .m{font-size:1.3cqw}.boom .k{font-size:1.2cqw}
-/* Smal: alleen het midden van de boom, met minder woorden en grotere letters */
-@container boom (max-width:900px){.boom>div{width:clamp(150%,var(--past),240%)}.boom li{display:none}.boom li.t{display:block;font-size:max(11px,1.33cqw)}}
-@container boom (max-width:300px){.boom li.t.m{display:none}}
-.slot{text-align:center;font-size:clamp(1.6rem,1.2rem + 1.8vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
-.slotknop{text-align:center}.slotknop .knop{margin-top:0}
+.boom li{position:absolute;transform:translate(-50%,-50%);font-size:1.75cqw;font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
+@media (min-width:62rem){
+ [data-stap="9"] .speel{grid-template:"stap boom" 1fr "slot boom" "knop boom" "weer boom" 1fr/minmax(0,1fr) minmax(0,2.4fr)}
+ [data-stap="9"] .stap{align-self:end}[data-stap="9"] .bediening{align-self:start;margin-top:.6rem}
+ .slot{font-size:clamp(2rem,3.4vw,2.75rem)}
+ .boom{justify-self:end;width:min(100%,(100svh - 7rem)*1600/1209);margin:0}
+}
+/* Smal: alleen het midden van de boom, met zes ideeën en grotere letters */
+@media (max-width:47.99rem){.boom>div{width:215%;left:-60%}.boom li{display:none}.boom li.t{display:block;font-size:max(11px,1.57cqw)}}
 
 /* Launch: de nieuwe webshop groeit naar volle breedte. De rest van de pagina staat stil. */
 :root{view-transition-name:none}

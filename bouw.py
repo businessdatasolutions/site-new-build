@@ -166,7 +166,7 @@ def nu_nieuw(t, uitleg):
         stukken = "".join(f'<li><div class="stof"><i class="{p["vorm"]}" style="--kleur:{w["kleuren"][kleur or p["kleuren"][0]]}"></i></div></li>' for p in w["producten"])
         return f'<div class="winkel{" leegstaand" if balk else ""}"><p class="raam"><u></u><u></u><u></u><span>{e(naam)}</span></p><div class="etalage">{balk}<ul>{stukken}</ul></div></div>'
     balk = f'<p class="balkje">{"<i></i>" * len(w["kleuren"])}</p>'
-    return (f'<div class="nunieuw"><div><h2>{kop}</h2><p>{tekst}</p><a class="hoofd" href="{uitleg}#demo">{knop}</a></div>'
+    return (f'<div class="nunieuw"><div><h2>{kop}</h2><p>{tekst}</p><a class="hoofd" href="{uitleg}">{knop}</a></div>'
             f'<div class="twee" aria-hidden="true">{winkel(d["nu"])}{winkel(d["nieuw"], balk, "wit")}</div></div>')
 
 
@@ -254,7 +254,7 @@ def uitlegpagina(t):
         raise SystemExit(f"Uitlegpagina ({t['taal']}) is te lang: {een_w} en {drie_w} woorden, hoogstens {WOORDEN}")
     return omhulsel(t, 3, u["titel"], u["omschrijving"],
                     f'<div class="eerste-kort baan">{deel1}</div>'
-                    f'<div class="baan"><section class="uitlegdeel demo" id="demo">{demo}<ol class="wens">{stappen}</ol></section>'
+                    f'<div class="baan"><section class="uitlegdeel demo">{demo}<ol class="wens">{stappen}</ol></section>'
                     f'<section class="uitlegdeel" id="oplevert">{deel2}<a class="door" href="{basis}{pad(t["taal"])[1]}">{e(u["casussen"])}</a></section></div>')
 
 
