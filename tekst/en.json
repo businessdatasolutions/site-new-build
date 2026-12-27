@@ -3,15 +3,15 @@
  "andere": "nl",
  "andere_naam": "Nederlands",
  "overslaan": "Skip to content",
- "titel": "You have the vision, we build the system · Business Data Solutions",
- "omschrijving": "Do you have a vision? We build the agentic software system behind it. You focus on your customer and your product, not on HR or IT.",
+ "titel": "You have the vision. We build the system. · Business Data Solutions",
+ "omschrijving": "Got a vision? We build the agentic software system behind it, so you can focus on your customers and your product, not on HR or IT.",
  "drie": [
   "Biggest.",
   "Best.",
   "Fastest."
  ],
  "kies": "Choose all three!",
- "w_kop": "You have the idea, we build the system",
+ "w_kop": "You have the idea. We build the system.",
  "a_label": [
   "Your vision",
   ""
@@ -19,41 +19,41 @@
  "w_stappen": [
   [
    "Choose",
-   "We sharpen your idea: where will you be the biggest, the best and the fastest, and what will your customer notice?",
+   "We sharpen your idea: where will you be the biggest, the best and the fastest, and what difference will your customers notice?",
    "Your ambition and imagination lead the way."
   ],
   [
    "Build",
-   "We build your agentic software system: agents that build and test according to your plan. We start small and go live soon.",
-   "Low start-up costs and fast results."
+   "We build your agentic software system: agents that build and test to your plan. We start small and go live quickly.",
+   "Low start-up costs and quick results."
   ],
   [
    "Take over",
-   "The system and the code are yours. You continue at your own pace, with or without us.",
-   "Full autonomy and optimal flexibility."
+   "The system and the code are yours. Keep building at your own pace, with or without us.",
+   "Full autonomy and maximum flexibility."
   ]
  ],
  "k_kop": "Ready to grow?",
- "k_tekst": "Start right away! Send us your idea and get a no-obligation quote within one working day.",
+ "k_tekst": "Get started today! Send us your idea and get a no-obligation quote within one working day.",
  "k_knop": "Send your idea",
  "formulier": {
   "idee": "Your idea",
-  "hulp": "Which problem will you solve?\nWhat will you build?\nWhat is your ambition?",
+  "hulp": "What problem will you solve?\nWhat will you build?\nWhat's your ambition?",
   "naam": "Your name",
   "mail": "Your email address",
   "website": "Your website",
   "optioneel": "optional",
   "onderwerp": "New idea from the website (English)",
   "bezig": "Sending…",
-  "dank": "We have your idea. You will get an answer within one working day.",
-  "fout": "Your idea was not sent. Try again or email witek@businessdatasolutions.nl."
+  "dank": "We've received your idea. You'll get a reply within one working day.",
+  "fout": "Sorry, your idea couldn't be sent. Please try again or email witek@businessdatasolutions.nl."
  },
- "voet": "Business Data Solutions · Ready to grow? Start now!",
- "w_tekst": "We design, build and test until it works. That improves what your company can do, what it offers and how your customer experiences it.",
- "pr_titel": "Cases · Business Data Solutions",
- "pr_omschrijving": "What the problem was, what we built and what the result was.",
- "pr_kop": "Cases",
- "pr_tekst": "Each case tells you what the problem was, what we built and what the result was.",
+ "voet": "Business Data Solutions · Ready to grow? Get started!",
+ "w_tekst": "We design, build and test until it works. That way, your business can do more, offer more and give customers a better experience.",
+ "pr_titel": "Case studies · Business Data Solutions",
+ "pr_omschrijving": "The problem, what we built and the result.",
+ "pr_kop": "Case studies",
+ "pr_tekst": "Each case study covers the problem, what we built and the result.",
  "pr_koppen": [
   "Problem",
   "Solution",
@@ -63,32 +63,32 @@
   {
    "id": "plinkie",
    "naam": "Plinkie",
-   "wat": "Comparing private leases for electric cars",
+   "wat": "Comparing personal leases for electric cars",
    "alt": "Plinkie on a phone, in Dutch: 846 electric cars from 21 providers, recalculated every night.",
    "delen": [
-    "Lease prices are hard to compare, because each provider uses different conditions.",
-    "Every night, Plinkie converts the prices of 21 Dutch providers into one fair price.",
-    "Live after six weeks. Now more than 20 providers, 800+ cars and about 80,000 offers at the latest prices."
+    "Lease prices are hard to compare because every provider uses different terms.",
+    "Every night, Plinkie converts prices from 21 Dutch providers into one fair, like-for-like price.",
+    "Live after six weeks. It now covers more than 20 providers, 800+ cars and around 80,000 offers, all with the latest prices."
    ],
    "link": "Open plinkie.nl (in Dutch)",
    "url": "https://plinkie.nl/",
    "kaart": [
     "6 weeks",
     "",
-    "Fair lease prices, calculated again every night",
-    "Plinkie compares private lease of electric cars from 21 providers."
+    "Fair lease prices, recalculated every night",
+    "Plinkie compares personal leases for electric cars from 21 providers."
    ]
   },
   {
    "id": "bonnenmonster",
    "naam": "Bonnenmonster",
    "wat": "Receipt scanning for freelancers",
-   "alt": "Bonnenmonster on a phone, in Dutch: 48 receipts, €1,302.93 in total, split across transport, groceries, restaurants and more.",
+   "alt": "Bonnenmonster on a phone, in Dutch: 48 receipts, €1,302.93 in total, split across transport, groceries, eating out and more.",
    "delen": [
-    "Freelancers lose receipts and spend hours on their VAT return.",
-    "You take a photo of the receipt. AI reads the shop, the date, the amount and the VAT. This also works with German, Belgian and French rates.",
+    "Freelancers lose receipts and spend hours on their VAT returns.",
+    "Take a photo of the receipt and AI reads the shop, date, total and VAT. It works with German, Belgian and French rates too.",
     {
-     "tekst": "Live in the Google Play Store since April 2026. Your receipts are encrypted in transit and in storage, in the EU.",
+     "tekst": "Live on the Google Play Store since April 2026. Your receipts are encrypted in transit and at rest, in the EU.",
      "functies": [
       [
        "Reads every item,",
@@ -110,25 +110,25 @@
    "kaart": [
     "21 weeks",
     "to the Play Store",
-    "Never type a receipt again",
-    "Bonnenmonster reads the shop, the amount and the VAT from each receipt. Made for freelancers."
+    "Never type up a receipt again",
+    "Bonnenmonster reads the shop, total and VAT on every receipt. Made for freelancers."
    ]
   },
   {
    "id": "change-game",
    "naam": "Change Game",
-   "wat": "Interactive serious game with AI for students at a university of applied sciences",
-   "alt": "Image of the game, in Dutch: a 3D workplace with employees, and the difference between what Ria says and what Ria thinks.",
+   "wat": "An interactive serious game with AI for students at a university of applied sciences",
+   "alt": "A scene from the game, in Dutch: a 3D workplace with employees, and the difference between what Ria says and what Ria thinks.",
    "delen": [
-    "Students learn the theory of change management, but rarely practise the conversation with employees who resist change.",
-    "A game in the browser with six AI characters in a 3D workplace. The student talks in their own words and sees afterwards what each person thought but did not say.",
-    "The game is live. After one hour, the student gets a personal report with parts of their own game."
+    "Students learn the theory of change management but rarely get to practise talking to employees who resist change.",
+    "A browser game with six AI characters in a 3D workplace. Students hold the conversation in their own words, then see what each person was thinking but didn't say.",
+    "The game is live. After an hour, each student gets a personal report with excerpts from their own game."
    ],
    "kaart": [
     "1 day",
     "",
-    "Practise the talk that you want to put off",
-    "Interactive serious game with AI for students at a university of applied sciences."
+    "Practise the conversation you'd rather put off",
+    "An interactive serious game with AI for students at a university of applied sciences."
    ]
   }
  ],
@@ -139,30 +139,30 @@
  ],
  "h1": [
   "What was impossible yesterday,",
-  "you build today.",
+  "you can build today.",
   "We keep it running."
  ],
  "knop": "See how we do it",
- "uitleg": "With an AI system that does the work, so that you can focus fully on your customer and your product.",
- "c_kop": "From idea to live",
- "c_link": "Read the case",
- "c_vraag": ["How can it be that fast?", "Imagine you want to add a new feature to your website. See how the agents build it.", "Watch the agents at work"],
+ "uitleg": "With an AI system that does the work, so you can focus fully on your customers and your product.",
+ "c_kop": "From idea to launch",
+ "c_link": "Read the case study",
+ "c_vraag": ["How is it done so quickly?", "Imagine you want to add a new feature to your website. See how the agents build it.", "Watch the agents at work"],
  "pr_noot": "Plinkie and Bonnenmonster are products of Business Data Solutions.",
  "cr": [
   "carousel",
   "slide",
   "of",
-  "Previous case",
-  "Next case"
+  "Previous case study",
+  "Next case study"
  ],
  "privacy": {
   "kop": "Privacy statement",
   "titel": "Privacy statement · Business Data Solutions",
-  "omschrijving": "Which data Business Data Solutions gets from you, how we use it and what your rights are.",
-  "datum": "Last changed on 27 December 2026",
+  "omschrijving": "What data Business Data Solutions collects from you, how we use it and what your rights are.",
+  "datum": "Last updated on 27 December 2026",
   "link": "Privacy statement",
-  "bij": "We use your data to answer you. Read the",
-  "intro": "When you send us your idea, we get your data. This page tells you what we do with it. We do not sell it and we do not use it for advertising.",
+  "bij": "We use your data to reply to you. Read our",
+  "intro": "When you send us your idea, you also give us your data. This page explains what we do with it. We don't sell it and we don't use it for advertising.",
   "delen": [
    [
     "Who is responsible?",
@@ -172,22 +172,22 @@
     ]
    ],
    [
-    "Which data do we get?",
+    "What data do we collect?",
     [
      [
       "From the form: your idea, your name, your email address and, if you fill it in, your website.",
-      "If you email us: your email address and what you write in your message.",
+      "If you email us: your email address and whatever you include in your message.",
       "If you visit the site: your IP address. Our web host keeps it for security."
      ],
-     "For the form we need your idea, name and email address. Without your email address we cannot answer you. You do not have to fill in your website. Do not put confidential information in your first message."
+     "To use the form, you need to give us your idea, name and email address. Without your email address, we can't reply to you. Your website is optional. Please don't include confidential information in your first message."
     ]
    ],
    [
     "How do we use it?",
     [
-     "We use your idea, name, email address and website to answer you and to discuss if we can build something for you. We may do this because you ask us to, and because it is necessary for a possible contract (Article 6(1)(b) of the GDPR).",
+     "We use your idea, name, email address and website to reply to you and to discuss whether we can build something for you. We are allowed to do this because you ask us to and because it is necessary for a possible contract (Article 6(1)(b) of the GDPR).",
      "Your IP address is processed to keep the site secure. That is our legitimate interest (Article 6(1)(f) of the GDPR).",
-     "We do not make automated decisions about you."
+     "We don't make automated decisions about you."
     ]
    ],
    [
@@ -199,21 +199,21 @@
       "Google provides our email.",
       "GitHub hosts this site and records the IP address of visitors."
      ],
-     "These services can process your data outside the European Union. Formspree uses servers in the United States.",
-     "Google and GitHub take part in the EU-US Data Privacy Framework. This is an agreement between the EU and the United States on the protection of data.",
-     "Formspree promises appropriate protection in its privacy policy, but does not name a specific safeguard. If you do not want your data to go through Formspree, email us at witek@businessdatasolutions.nl."
+     "These services may process your data outside the European Union. Formspree uses servers in the United States.",
+     "Google and GitHub take part in the EU-US Data Privacy Framework, an agreement between the EU and the United States on data protection.",
+     "Formspree promises appropriate protection in its privacy policy but doesn't name a specific safeguard. If you'd rather your data didn't go through Formspree, email us at witek@businessdatasolutions.nl."
     ]
    ],
    [
     "How long do we keep it?",
     [
-     "If there is no contract, we delete your message no later than twelve months after our last contact. We do this in our email and at Formspree. If you become a customer, we keep what is necessary for the work and for legal record-keeping."
+     "If we don't end up working together, we delete your message from our email and from Formspree no later than twelve months after we were last in touch. If you become a customer, we keep what we need for the work and to meet our legal record-keeping obligations."
     ]
    ],
    [
     "Does this site use cookies?",
     [
-     "No. This site does not set cookies and does not measure your visit. It has links to other sites, such as Plinkie and Google Play. Their own rules apply there."
+     "No. This site doesn't set cookies and doesn't measure your visit. It links to other sites, such as Plinkie and Google Play, which have their own rules."
     ]
    ],
    [
@@ -221,96 +221,96 @@
     [
      "You can ask us to:",
      [
-      "show you your data",
+      "show you the data we hold about you",
       "correct or delete it",
-      "limit how we use it",
-      "transfer it to you or to someone else"
+      "restrict how we use it",
+      "transfer it to you or someone else"
      ],
-     "You can also object to the use of your data. Email witek@businessdatasolutions.nl. You will get an answer within one month.",
-     "If you do not agree with us, you can file a complaint with the Dutch data protection authority (Autoriteit Persoonsgegevens) at autoriteitpersoonsgegevens.nl."
+     "You can also object to our use of your data. Email witek@businessdatasolutions.nl and you'll get a reply within one month.",
+     "If you disagree with us, you can make a complaint to the Dutch data protection authority (Autoriteit Persoonsgegevens) at autoriteitpersoonsgegevens.nl."
     ]
    ],
    [
     "Can this statement change?",
     [
-     "Yes. If the site or the services that we use change, we update this text. The date at the top then changes too."
+     "Yes. If the site or the services we use change, we'll update this text and the date at the top."
     ]
    ]
   ],
-  "cookies_proef": "This site does not set cookies. At the moment we compare two versions of the homepage. Your browser remembers which version you saw and which steps are already counted. For each version we count how many visitors see the page, click the button and send an idea. If you send an idea, we also see which version you saw. The site has links to other sites, such as Plinkie and Google Play. Their own rules apply there."
+  "cookies_proef": "This site doesn't set cookies. We are currently comparing two versions of the homepage. Your browser remembers which version you saw and which steps have already been counted. For each version, we count how many visitors see the page, click the button and send an idea. If you send an idea, we also see which version you saw. The site links to other sites, such as Plinkie and Google Play, which have their own rules."
  },
  "knop_naar": "#werkwijze",
  "u_link": "agentic software system",
  "uitlegpagina": {
   "titel": "What is an agentic software system? · Business Data Solutions",
-  "omschrijving": "A team of AI agents builds, tests and maintains your product. Read in 3 minutes what it is and what you get from it.",
+  "omschrijving": "A team of AI agents builds, tests and maintains your product. Find out in 3 minutes what it is and what it does for you.",
   "kop": "A team of AI agents builds your idea",
   "wat": [
    "An agentic software system is a team of AI agents that builds, tests and maintains your product. You decide what comes next. The agents do the work.",
    "An AI agent is software that takes its own steps towards a goal. A chatbot gives you an answer. An agent does the work and checks the result."
   ],
-  "wens_kop": "How one wish becomes real",
-  "wens_tekst": "Imagine: you sell clothes in your own web shop and you get an idea for a new feature.",
+  "wens_kop": "How a wish becomes reality",
+  "wens_tekst": "Imagine you sell clothes in your own online shop and have an idea for a new feature.",
   "wens": [
-   ["You", "give the task: \"Make a colour bar with all the colours of all my products. When customers click a colour, they see all the clothes in that colour.\""],
-   ["Designer", "checks the documentation and writes down the feature, the requirements and the design."],
+   ["You", "set the task: 'Make a colour bar showing every colour across all my products. When customers click a colour, they see all the clothes in that colour.'"],
+   ["Designer", "checks the documentation and writes up the feature, the requirements and the design."],
    ["Builder", "makes the colour bar."],
-   ["Tester", "checks everything and finds two things that can be better."],
-   ["Improver", "solves them. The tester approves the result."],
-   ["You", "compare old and new and click Launch. Your customers use it."]
+   ["Tester", "checks everything and finds two things to improve."],
+   ["Improver", "fixes them. The tester approves the result."],
+   ["You", "compare old and new and click Launch. Your customers start using it."]
   ],
   "demo": {
    "stappen": [
-    "This is your web shop",
-    "You give the task",
-    "First the agents document what they will build and how",
+    "This is your online shop",
+    "You set the task",
+    "First, the agents document what they'll build and how",
     "Then they build, test and improve",
     "Compare old and new",
     "Your new feature is live. Choose a colour!",
-    "Next idea: more colours at once",
-    "Next idea: try it on",
+    "Next idea: several colours at once",
+    "Next idea: try clothes on",
     "Keep growing"
    ],
-   "knoppen": ["Give the task", "", "", "", "Done! Click Launch", "Next idea", "Next idea", "Next idea", "Play again"],
-   "bezig": ["Task received…", "The designer documents…", "The builder builds…", "The tester tests…", "The improver improves…"],
+   "knoppen": ["Set the task", "", "", "", "Done! Click Launch", "Next idea", "Next idea", "Next idea", "Play again"],
+   "bezig": ["Task received…", "The designer is documenting…", "The builder is building…", "The tester is testing…", "The improver is improving…"],
    "pauze": "Pause",
    "verder": "Continue",
-   "resultaat": "Go to the result",
+   "resultaat": "Skip to the result",
    "idee": [
-    "Would my customers like to see all the colours of all my products in one bar?",
-    "My customers want to choose more than one colour at once.",
-    "My customers want to see how clothes look on a person."
+    "Would my customers like to see every colour across all my products in one bar?",
+    "My customers want to choose several colours at once.",
+    "My customers want to see what the clothes look like on someone."
    ],
    "idee_kop": "Your idea",
    "opdracht_kop": "Your task",
-   "opdracht": "Make a colour bar with all the colours of all my products. When customers click a colour, they see all the clothes in that colour.",
+   "opdracht": "Make a colour bar showing every colour across all my products. When customers click a colour, they see all the clothes in that colour.",
    "doc": [
-    ["Documentation", "Checked: matches the web shop"],
+    ["Documentation", "Checked: matches the online shop"],
     ["Feature", "Customers choose a colour and see all the clothes in that colour"],
-    ["Requirement", "Blue shows T-shirt, sweater, trousers and dress"],
-    ["Design", "Each colour has its name next to it"]
+    ["Requirement", "Blue shows a T-shirt, jumper, trousers and dress"],
+    ["Design", "Each colour is labelled with its name"]
    ],
    "agents": ["Designer", "Builder", "Tester", "Improver"],
    "klaar": [
     "Feature, requirements and design are ready",
     "Colour bar built",
-    "Everything works, two things can be better",
+    "Everything works, but two things could be better",
     "Your choice is kept and the bar fits on one line",
     "Approved"
    ],
    "spel": [
     "The builder adds colour after colour",
     "Test: choose blue",
-    "To improve: choice is lost, bar too long",
+    "To improve: choice gets lost, bar too long",
     "The improver fixes two things",
     "Fixed: the choice is kept",
     "Fixed: the bar fits on one line",
     "Test: choose red",
-    "Test: red for women",
+    "Test: red under Women",
     "The choice is kept"
    ],
    "minuten": "minutes",
-   "winkel": "Your web shop",
+   "winkel": "Your online shop",
    "nu": "Now",
    "nieuw": "New",
    "live": "Live",
@@ -318,8 +318,8 @@
    "groepen": ["All", "Women", "Men"],
    "kleur": "Colour",
    "alle": "all",
-   "leeg": "No clothes in this colour. Choose a different colour or department.",
-   "producten": ["Cotton T-shirt", "Wool sweater", "Straight trousers", "Summer dress", "Short jacket", "Pleated skirt", "Basic T-shirt", "Fine sweater"],
+   "leeg": "No clothes in this colour. Try another colour or department.",
+   "producten": ["Cotton T-shirt", "Wool jumper", "Straight-leg trousers", "Summer dress", "Short jacket", "Pleated skirt", "Basic T-shirt", "Fine-knit jumper"],
    "kleuren": {
     "zwart": "black",
     "grijs": "grey",
@@ -332,13 +332,13 @@
     "groen": "green",
     "blauw": "blue"
    },
-   "persoon": "Who tries it on?",
+   "persoon": "Who's trying it on?",
    "stukken": {"shirt": "T-shirt", "broek": "Trousers"},
    "draai": "Turn",
-   "beeld": "{naam} wears: {kleding}",
+   "beeld": "{naam} is wearing: {kleding}",
    "boom": [
     "Fashion show",
-    "Swap|event",
+    "Clothes|swap",
     "Accessories",
     "Made to|measure",
     "Personal|stylist",
@@ -348,34 +348,34 @@
     "Colour|advice",
     "Size advice",
     "Outfit of|the day",
-    "Clothing|rental",
+    "Clothing|hire",
     "Shop|together",
     "Second-hand",
     "Lookbook",
-    "Customer|club",
-    "Party wear",
+    "Loyalty|club",
+    "Partywear",
     "Laundry|tips",
     "Wardrobe|clear-out",
     "Repairs",
     "Wish list",
-    "Gift help",
-    "Packing|help"
+    "Gift ideas",
+    "Packing|tips"
    ],
    "slot": "Your imagination becomes your business"
   },
   "winst": [
-   ["Your idea goes live soon", "We start small. Your customers use the first version and you see what they think of it."],
-   ["You have time for your customer", "The agents build, test and update. You talk to customers and decide what makes your product better."],
-   ["Your money goes to growth", "You invest in a better product and a better customer experience. For each new wish, you give the agents a new task."],
-   ["It is yours", "You own the system and the code. You continue at your own pace, with or without us."]
+   ["Your idea goes live quickly", "We start small. Your customers use the first version and you see what they think of it."],
+   ["You have time for your customers", "The agents build, test and update. You talk to customers and work out how to make your product better."],
+   ["Your money goes into growth", "You invest in a better product and a better customer experience. Got a new wish? Give the agents a new task."],
+   ["It's yours", "You own the system and the code. Keep building at your own pace, with or without us."]
   ],
-  "duur_kop": "How fast we went from idea to live",
+  "duur_kop": "How quickly we went from idea to launch",
   "duur": [["Change Game", "1 day", 1], ["Plinkie", "6 weeks", 42], ["Bonnenmonster", "21 weeks", 147]],
-  "casussen": "Read the cases",
-  "oplevert": ["What do you get from it?", "3 minutes"]
+  "casussen": "Read the case studies",
+  "oplevert": ["What's in it for you?", "3 minutes"]
  },
  "niet_gevonden": [
-  "This page does not exist",
+  "This page doesn't exist",
   "Go to the homepage"
  ]
 }
