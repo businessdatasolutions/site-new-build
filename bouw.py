@@ -153,7 +153,7 @@ def ambitiekaart(t, basis):
     groot, klein = map(e, t["a_label"])
     drie = " ".join(f"<span>{VINK}{e(w)}</span>" for w in t["drie"])
     return (f'<aside class="casus ambitiekaart"><img src="{basis}beeld/ambitie.webp" width="1000" height="1000" loading="lazy" alt="">'
-            f'<p class="cijfer"><b>{groot}</b> {klein}</p><div class="vlak"><p>{e(t["ambitie"])}</p><h3>{drie}</h3>'
+            f'<p class="cijfer"><b>{groot}</b>{klein and " " + klein}</p><div class="vlak"><h3>{drie}</h3>'
             f'<p class="kies">{e(t["kies"])}</p><a class="lees-door" href="#kennismaken">{e(t["k_knop"])}</a></div></aside>')
 
 

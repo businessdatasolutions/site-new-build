@@ -5,8 +5,8 @@
     "T1": {
       "deel": "kop",
       "b": {
-        "nl": {"h1": ["", "Jij hebt het 10X-idee.", "Wij bouwen het systeem erachter."]},
-        "en": {"h1": ["", "You have the 10X idea.", "We build the system behind it."]}
+        "nl": {"h1": ["", "Jij hebt de visie.", "Wij bouwen het systeem erachter."]},
+        "en": {"h1": ["", "You have the vision.", "We build the system behind it."]}
       }
     },
     "T2": {

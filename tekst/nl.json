@@ -3,9 +3,8 @@
  "andere": "en",
  "andere_naam": "English",
  "overslaan": "Naar de inhoud",
- "titel": "Jij hebt het 10X-idee, wij bouwen het systeem · Business Data Solutions",
- "omschrijving": "Heb je een 10X-idee? Wij bouwen het agentic softwaresysteem erachter. Zo richt jij je op je klant en je product, en niet op HR of IT.",
- "ambitie": "Jouw business ambitie:",
+ "titel": "Jij hebt de visie, wij bouwen het systeem · Business Data Solutions",
+ "omschrijving": "Heb je een visie? Wij bouwen het agentic softwaresysteem erachter. Zo richt jij je op je klant en je product, en niet op HR of IT.",
  "drie": [
   "De grootste.",
   "De beste.",
@@ -14,8 +13,8 @@
  "kies": "Ik kies alle drie!",
  "w_kop": "Jij hebt het idee, wij bouwen het systeem",
  "a_label": [
-  "10X",
-  "jouw idee"
+  "Jouw visie",
+  ""
  ],
  "w_stappen": [
   [

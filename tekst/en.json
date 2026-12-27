@@ -3,9 +3,8 @@
  "andere": "nl",
  "andere_naam": "Nederlands",
  "overslaan": "Skip to content",
- "titel": "You have the 10X idea, we build the system · Business Data Solutions",
- "omschrijving": "Do you have a 10X idea? We build the agentic software system behind it. You focus on your customer and your product, not on HR or IT.",
- "ambitie": "Your business ambition:",
+ "titel": "You have the vision, we build the system · Business Data Solutions",
+ "omschrijving": "Do you have a vision? We build the agentic software system behind it. You focus on your customer and your product, not on HR or IT.",
  "drie": [
   "Biggest.",
   "Best.",
@@ -14,8 +13,8 @@
  "kies": "I'll take all three!",
  "w_kop": "You have the idea, we build the system",
  "a_label": [
-  "10X",
-  "your idea"
+  "Your vision",
+  ""
  ],
  "w_stappen": [
   [
