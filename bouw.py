@@ -15,7 +15,7 @@ UIT = HIER / "uit"
 MAIL = "witek@businessdatasolutions.nl"
 ADRES = "https://businessdatasolutions.github.io/site-new-build/"  # volledig adres, met / aan het eind
 VINDBAAR = False  # True haalt noindex weg en maakt een sitemap. Pas doen op het definitieve adres.
-WOORDEN = (150, 400)  # hoogste aantal woorden op de uitlegpagina na 1 en na 3 minuten
+WOORDEN = (150, 400)  # hoogste aantal woorden op de uitlegpagina na 1 en na 3 minuten, zonder de tekst die bij de lopende klok hoort
 FORMSPREE = "https://formspree.io/f/xqkyqoez"  # hetzelfde formulier als op de huidige site
 VINK = ('<svg class="vink" viewBox="0 0 24 24" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2"/>'
         '<path d="M6 12.5l4.2 4.5L18.5 7"/></svg>')
@@ -74,7 +74,7 @@ def omhulsel(t, soort, titel, omschrijving, inhoud):
     privacy = basis + pad(t["taal"])[2]
     eigen, vreemd = ADRES + pad(t["taal"])[soort], ADRES + pad(t["andere"])[soort]
     meet = f' data-meet="{e(t["proef"]["meetadres"] or "")}"' if "proef" in t else ""
-    scripts = ["formulier.js"] * (soort != 2) + ["carrousel.js"] * (soort == 0) + ["wens.js"] * (soort == 3) + ["meet.js"] * ("proef" in t)
+    scripts = ["formulier.js"] * (soort != 2) + ["carrousel.js"] * (soort == 0) + ["webshop.js"] * (soort == 3) + ["meet.js"] * ("proef" in t)
     scripts = "\n".join(f'<script defer src="{basis}{s}"></script>' for s in scripts)
     return f"""<!doctype html>
 <html lang="{t['taal']}"{meet}>
@@ -209,26 +209,40 @@ def privacypagina(t):
                     f'<div class="baan privacy"><h1>{e(p["kop"])}</h1><p class="datum">{e(p["datum"])}</p><p>{rijk(p["intro"])}</p>{delen}</div>')
 
 
+def webshopdemo(t, basis):
+    """De demo met de webshop, plus de tekst die de bezoeker in eigen tempo leest tot en met Live. Zonder script staan er alleen de stappen."""
+    d, w = t["uitlegpagina"]["demo"], json.loads((HIER / "webshop.json").read_text())
+    stukken = [s for s in ("shirt", "broek") if all((HIER / f"bron/beeld/paspop/{p}-{s}-000.webp").exists() for p in w["personen"])]
+    if len(d["boom"]) != len(w["bladeren"]) or len(d["producten"]) != len(w["producten"]) or d["kleuren"].keys() != w["kleuren"].keys():
+        raise SystemExit(f"De demo ({t['taal']}) past niet bij webshop.json: ideeën, producten of kleuren")
+    data = json.dumps(w | {"tekst": d, "basis": basis, "stukken": stukken, "knop": t["k_knop"]}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
+    html = (f'<script type="application/json">{data}</script><div class="speel" hidden><h3 class="stap" role="status"></h3>'
+            f'<p class="bediening"><button type="button" class="hoofd"></button><button type="button" class="volg pauze"></button><button type="button" class="volg resultaat">{e(d["resultaat"])}</button></p>'
+            '<div class="toneel"></div></div>')
+    return html, " ".join([*(d["stappen"][i] for i in (0, 1, 4, 5)), d["idee"][0], d["opdracht"]])
+
+
 def uitlegpagina(t):
     """Wat het is en wat het oplevert, elk binnen een woordbudget. Het deel over de investering volgt als er bedragen zijn."""
     u, basis = t["uitlegpagina"], "../" * pad(t["taal"])[3].count("/")
     winst, drie = u["oplevert"]
-    klant = t["uitlegpagina"]["wens"][0][0]
+    klant = u["wens"][0][0]
     stappen = "".join(f'<li{" class=klant" if a == klant else ""}><span class="wie">{e(a)}</span> {e(b)}</li>' for a, b in u["wens"])
     langst = max(d for *_, d in u["duur"])
+    demo, zelf = webshopdemo(t, basis)
     deel1 = (f'<h1>{e(u["kop"])}</h1>' + "".join(f'<p class="uitleg">{e(a)}</p>' for a in u["wat"]),
-             f'<h2>{e(u["wens_kop"])}</h2><p>{e(u["wens_tekst"])}</p>', f'<ol class="wens">{stappen}</ol>')
+             f'<h2>{e(u["wens_kop"])}</h2><p>{e(u["wens_tekst"])}</p>')
     deel2 = (f'<h2>{e(winst)}</h2><dl class="winst">' + "".join(f"<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>" for a, b in u["winst"]) + "</dl>"
              f'<h3>{e(u["duur_kop"])}</h3><ul class="duur">'
              + "".join(f'<li>{e(a)} <span class="balk" style="--deel:{d / langst:.3f}">{e(b)}</span></li>' for a, b, d in u["duur"]) + "</ul>")
     tel = lambda h: len(re.sub(r"<[^>]+>", " ", h).split())
-    een_w = tel(" ".join(deel1)); drie_w = een_w + tel(deel2)
+    een_w = tel(" ".join(deel1) + zelf); drie_w = een_w + tel(deel2)
     if een_w > WOORDEN[0] or drie_w > WOORDEN[1]:
         raise SystemExit(f"Uitlegpagina ({t['taal']}) is te lang: {een_w} en {drie_w} woorden, hoogstens {WOORDEN}")
     tijden = f'<p class="leestijd"><a href="#oplevert">{e(winst)} ({e(drie)})</a></p>'
     return omhulsel(t, 3, u["titel"], u["omschrijving"],
                     f'<div class="eerste-kort baan">{deel1[0]}{tijden}</div>'
-                    f'<div class="baan"><section class="uitlegdeel">{deel1[1]}<button type="button" class="volg" data-weer="{e(u["weer"])}" hidden>{e(u["volg"])}</button>{deel1[2]}</section>'
+                    f'<div class="baan"><section class="uitlegdeel demo">{deel1[1]}{demo}<ol class="wens">{stappen}</ol></section>'
                     f'<section class="uitlegdeel" id="oplevert">{deel2}<a class="door" href="{basis}{pad(t["taal"])[1]}">{e(u["casussen"])}</a></section></div>')
 
 

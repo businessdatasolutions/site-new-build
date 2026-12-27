@@ -148,10 +148,10 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .wens{counter-reset:w;display:grid;gap:.75rem;margin-top:1.25rem}
 .wens li{counter-increment:w;padding:.9rem 1rem;border:2px solid var(--rand);border-radius:6px;font-size:1rem;line-height:1.45}
 .wens li::before{content:counter(w);display:block;font-size:1.5rem;font-weight:700;line-height:1.2;margin-bottom:.3rem}
+.wens[hidden]{display:none}
 .wens .klant{background:var(--creme)}
 .wens .wie{display:block;font-weight:600}
-.wens .bezig{border-color:var(--zwart);box-shadow:inset 0 0 0 2px var(--zwart)}
-@media (min-width:62rem){.wens{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media (min-width:62rem){.wens{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .winst{display:grid;gap:2rem 4rem;margin-top:2rem}.winst dd{margin-top:.4rem;max-width:32rem}
 @media (min-width:56rem){.winst{grid-template-columns:1fr 1fr}}
 .duur{display:grid;gap:1rem;max-width:44rem;margin-top:1.25rem}
@@ -160,3 +160,87 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .duur .balk::before{content:"";flex:none;width:calc((100% - 6.5rem)*var(--deel));min-width:3px;height:1.4rem;background:var(--zwart);border-radius:2px}
 @media (max-width:30rem){.duur li{grid-template-columns:1fr}}
 .nietgevonden{padding-block:clamp(2rem,8vh,6rem)}.nietgevonden div+div{margin-top:3rem}.nietgevonden p{margin-top:1rem}
+
+
+/* Demo met de webshop. Knoppen in de demo zijn zwart of wit: geel staat alleen op 'Stuur je idee'. */
+.uitlegdeel .stap{margin-top:2rem;font-size:1.35rem;line-height:1.25;letter-spacing:-.015em;text-wrap:balance}
+.bediening{display:flex;flex-wrap:wrap;gap:.6rem;min-height:3.25rem;margin-top:.9rem}
+.bediening .volg,.hoofd{margin:0;min-height:3rem;padding:.6rem 1.25rem}
+.hoofd{font:inherit;font-weight:600;background:var(--zwart);color:#fff;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}
+.hoofd:hover{background:#3a3a3a}.hoofd[hidden]{display:none}
+[data-stap="9"] .hoofd{background:#fff;color:inherit}[data-stap="9"] .hoofd:hover{background:var(--creme)}
+.toneel{display:grid;gap:1.25rem;margin-top:1.25rem;padding:clamp(.75rem,2.5vw,2rem);background:var(--creme);border-radius:6px;font-size:1rem;line-height:1.45}
+.toneel>*{min-width:0}
+.toneel fieldset{min-width:0;margin:0;padding:0;border:0}
+.toneel .weg{visibility:hidden}
+.idee-wolk{justify-self:start;max-width:36rem;padding:.8rem 1.15rem;background:#fff;border:2px solid var(--zwart);border-radius:1.4rem 1.4rem 1.4rem 0}
+.opdracht{max-width:44rem;padding:1rem 1.25rem;background:#fff;border:2px solid var(--zwart);border-radius:6px}
+.twee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.6rem,2vw,1.5rem);align-items:start}
+.twee.bouw{grid-template-columns:minmax(0,1fr)}
+@media (min-width:56rem){.twee.bouw{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.winkel{container-type:inline-size;overflow:hidden;background:#fff;border:1px solid #8b919b;border-radius:6px}
+.winkel.live{view-transition-name:winkel}
+[data-stap="5"] .twee>.winkel:last-child{view-transition-name:winkel}
+.raam{display:flex;align-items:center;gap:.35rem;padding:.55rem .75rem;border-bottom:1px solid var(--rand);font-size:.9375rem;font-weight:600}
+.raam u{width:.55rem;height:.55rem;border-radius:50%;background:var(--rand)}.raam span{margin-left:.4rem}
+.raam b{margin-left:auto;padding:.05rem .6rem;border-radius:1rem;background:#1f6b3a;color:#fff;font-size:.875rem}
+.etalage{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;padding:.75rem}
+.etalage p.menu{display:flex;flex-wrap:wrap;gap:0 .9rem;font-size:.875rem;color:var(--zacht)}
+.etalage ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;align-content:start}
+.live .etalage ul{min-height:15rem}
+.etalage li{text-align:center;font-size:.8125rem;line-height:1.25}
+.etalage li small{display:block;font-size:.8125rem;color:var(--zacht)}
+.stof{width:min(100%,9rem);margin:0 auto .3rem;filter:drop-shadow(0 0 1px rgb(0 0 0/.55))}
+.stof i{display:block;aspect-ratio:1}
+.dichtbij .stof i{background:linear-gradient(var(--kleur),var(--kleur)),var(--foto) center/contain no-repeat;background-blend-mode:multiply;mask:var(--foto) center/contain no-repeat}
+@container (min-width:26rem){.etalage ul{grid-template-columns:repeat(4,minmax(0,1fr))}.etalage li,.etalage li small{font-size:.875rem}}
+@container (min-width:46rem){.etalage{gap:1.25rem;padding:1.25rem}.etalage li,.etalage li small{font-size:1rem}}
+/* Twee webshops naast elkaar op de telefoon: alleen beeld, want namen passen daar niet */
+@container (max-width:13rem){.etalage li span{display:none}.etalage p.menu{gap:0 .45rem;font-size:.75rem}.balkje{gap:.1rem}}
+.leeg:empty{display:none}
+.balkje{display:flex;gap:.2rem}.balkje i{flex:0 1 1.5rem;aspect-ratio:1;border:1px solid #6b7280;border-radius:50%}
+/* Keuzes in de webshop: naam bij elke kleur, minstens 44 pixels hoog en breed */
+.etalage legend{padding:0;font-size:.875rem;color:var(--zacht)}
+.etalage fieldset>div{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.25rem}
+.etalage fieldset label{position:relative;display:grid;place-items:center;align-content:center;gap:.2rem;min-width:2.75rem;min-height:2.75rem;padding:.25rem .8rem;border:2px solid transparent;border-radius:6px;font-size:.9375rem;line-height:1.2;cursor:pointer}
+.etalage .kleurbalk label{width:3.9rem;min-height:3.75rem;padding:.25rem 0}
+.etalage fieldset input{position:absolute;width:1px;height:1px;margin:0;opacity:0}
+.kleurbalk i{width:1.6rem;height:1.6rem;border:1px solid #6b7280;border-radius:50%}
+.kleurbalk .alle{background:linear-gradient(135deg,#b5382f 0 33%,#c98a1b 33% 66%,#2f5f9e 66%)}
+.etalage fieldset label:hover{background:var(--creme)}
+.etalage label:has(:checked){border-color:var(--zwart);font-weight:600}
+.etalage fieldset label:has(:focus-visible){outline:3px solid var(--zwart);outline-offset:2px}
+
+.werk{min-width:0;padding:1rem 1.25rem;background:#fff;border:1px solid #8b919b;border-radius:6px}
+.klok{color:var(--zacht)}.klok b{font-size:2.25rem;line-height:1.1;letter-spacing:-.02em;color:var(--zwart);font-variant-numeric:tabular-nums}
+.doc{margin-top:.75rem}.doc div{display:grid;gap:0 1rem;padding:.6rem 0;border-top:1px solid var(--rand)}.doc dt{font-size:1rem}
+@media (min-width:36rem){.doc div{grid-template-columns:8.5rem 1fr}}
+.banen{display:grid;gap:.9rem;margin-top:.75rem}
+.banen b{font-weight:600}.banen .spoor{position:relative;display:block;height:.8rem;margin:.25rem 0;background:#ece7db;border-radius:2px;overflow:hidden}
+.banen .spoor i{position:absolute;inset-block:0;width:0;background:var(--zwart)}
+.banen .klaar{display:block;min-height:1.45em;color:var(--zacht)}
+.verslag .banen{gap:.6rem 1.5rem}@media (min-width:44rem){.verslag .banen{grid-template-columns:1fr 1fr}}
+
+.paskamer{display:grid;grid-template-columns:minmax(0,1fr);gap:1rem}
+.figuur canvas{display:block;width:min(100%,16.75rem,34.6svh);height:auto;margin-inline:auto;touch-action:pan-y;cursor:grab}.figuur canvas:active{cursor:grabbing}
+.figuur label{display:flex;align-items:center;gap:.75rem;max-width:18rem;margin:.25rem auto 0}
+.figuur input{flex:1;min-width:0;height:2.75rem;margin:0;accent-color:var(--zwart)}
+.paskamer fieldset+fieldset,.keuzes{margin-top:1rem}
+@container (min-width:40rem){.paskamer{grid-template-columns:minmax(0,20rem) minmax(0,1fr);align-items:center;gap:2rem}}
+
+.boom{container-type:inline-size;overflow:hidden}.boom>div{position:relative}
+.boom img{display:block;width:100%;height:auto}
+.boom li{position:absolute;transform:translate(-50%,-50%);font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
+.boom .g{font-size:1.65cqw}.boom .m{font-size:1.3cqw}.boom .k{font-size:1.2cqw}
+/* Smal: alleen het midden van de boom, met minder woorden en grotere letters */
+@container (max-width:900px){.boom>div{width:240%;margin-left:-70%}.boom li{display:none}.boom li.t{display:block;font-size:max(11px,3.2cqw)}}
+@container (max-width:300px){.boom li.t.m{display:none}}
+.slot{text-align:center;font-size:clamp(1.6rem,1.2rem + 1.8vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+.slotknop{text-align:center}.slotknop .knop{margin-top:0}
+
+/* Launch: de nieuwe webshop groeit naar volle breedte. De rest van de pagina staat stil. */
+:root{view-transition-name:none}
+::view-transition-group(winkel){animation-duration:.6s}
+::view-transition-old(winkel),::view-transition-new(winkel){height:100%;object-fit:cover;object-position:top}
+@media (prefers-reduced-motion:reduce){::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}}

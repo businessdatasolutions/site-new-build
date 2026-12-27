@@ -130,7 +130,11 @@
    ]
   }
  ],
- "voor_wie": ["Voor", "ondernemers", "met visie"],
+ "voor_wie": [
+  "Voor",
+  "ondernemers",
+  "met visie"
+ ],
  "h1": [
   "Wat gisteren onmogelijk was,",
   "bouw jij nu.",
@@ -243,72 +247,119 @@
    "Een AI-agent is software die zelf stappen zet naar een doel. Een chatbot geeft je een antwoord. Een agent voert het werk uit en controleert het resultaat."
   ],
   "wens_kop": "Zo wordt één wens werkelijkheid",
-  "wens_tekst": "Een voorbeeld uit Plinkie, onze vergelijker voor private lease.",
-  "volg": "Volg de wens",
-  "weer": "Nog een keer",
+  "wens_tekst": "Stel: je verkoopt kleding in je eigen webshop en je krijgt een idee voor een nieuwe functie.",
   "wens": [
-   [
-    "Jij",
-    "vraagt: \"Laat bezoekers sorteren op rijbereik.\""
-   ],
-   [
-    "Agents",
-    "maken een plan en bouwen het."
-   ],
-   [
-    "Agents",
-    "testen of het werkt."
-   ],
-   [
-    "Jij",
-    "bekijkt het en keurt het goed."
-   ],
-   [
-    "Live:",
-    "je klanten gebruiken het."
-   ]
+   ["Jij", "geeft de opdracht: \"Maak een balk met alle kleuren van mijn producten.\""],
+   ["Ontwerper", "controleert de documentatie en schrijft de functie, de eisen en het ontwerp op."],
+   ["Bouwer", "maakt de kleurenbalk."],
+   ["Tester", "controleert alles en vindt twee dingen die beter kunnen."],
+   ["Verbeteraar", "lost ze op. De tester keurt het goed."],
+   ["Jij", "vergelijkt oud en nieuw en klikt op Launch. Je klanten gebruiken het."]
   ],
+  "demo": {
+   "stappen": [
+    "Dit is jouw webshop",
+    "Je geeft de opdracht",
+    "De agents schrijven eerst op wat er komt",
+    "Dan bouwen, testen en verbeteren ze",
+    "Vergelijk oud en nieuw",
+    "Je nieuwe functie is live. Kies een kleur!",
+    "Volgend idee: meer kleuren tegelijk",
+    "Volgend idee: kleding passen",
+    "Blijf groeien"
+   ],
+   "knoppen": ["Geef de opdracht", "", "", "", "Launch", "Volgend idee", "Volgend idee", "Volgend idee", "Nog een keer"],
+   "pauze": "Pauze",
+   "verder": "Verder",
+   "resultaat": "Naar het resultaat",
+   "idee": [
+    "Zou het prettig zijn als mijn klant alle kleuren van al mijn producten in één balk ziet?",
+    "Mijn klant wil meerdere kleuren tegelijk kunnen kiezen.",
+    "Mijn klant wil zien hoe kleding iemand staat."
+   ],
+   "opdracht_kop": "Jouw opdracht",
+   "opdracht": "Maak een kleurenbalk met alle kleuren van al mijn producten. Klikt een klant op een kleur, dan ziet hij alle kleding in die kleur.",
+   "doc": [
+    ["Documentatie", "Gecontroleerd: klopt met de webshop"],
+    ["Functie", "De klant kiest een kleur en ziet alle kleding in die kleur"],
+    ["Eis", "Blauw toont T-shirt, trui, broek en jurk"],
+    ["Ontwerp", "De naam staat bij elke kleur"]
+   ],
+   "agents": ["Ontwerper", "Bouwer", "Tester", "Verbeteraar"],
+   "klaar": [
+    "Functie, eisen en ontwerp staan klaar",
+    "Kleurenbalk gebouwd",
+    "Alles werkt, twee dingen kunnen beter",
+    "Je keuze blijft staan en de balk past op één regel",
+    "Goedgekeurd"
+   ],
+   "minuten": "minuten",
+   "winkel": "Jouw webshop",
+   "nu": "Nu",
+   "nieuw": "Nieuw",
+   "live": "Live",
+   "afdeling": "Afdeling",
+   "groepen": ["Alles", "Dames", "Heren"],
+   "kleur": "Kleur",
+   "alle": "alle",
+   "leeg": "Geen kleding in deze kleur. Kies een andere kleur of afdeling.",
+   "producten": ["Katoenen T-shirt", "Wollen trui", "Rechte broek", "Zomerjurk", "Korte jas", "Plooirok", "Basic T-shirt", "Fijne trui"],
+   "kleuren": {
+    "zwart": "zwart",
+    "grijs": "grijs",
+    "wit": "wit",
+    "zand": "zand",
+    "bruin": "bruin",
+    "rood": "rood",
+    "roze": "roze",
+    "oker": "oker",
+    "groen": "groen",
+    "blauw": "blauw"
+   },
+   "persoon": "Wie past het?",
+   "stukken": {"shirt": "T-shirt", "broek": "Broek"},
+   "draai": "Draai",
+   "beeld": "{naam} draagt: {kleding}",
+   "boom": [
+    "Modeshow",
+    "Ruilbeurs",
+    "Accessoires",
+    "Kleding|op maat",
+    "Persoonlijke|stylist",
+    "Influencer|agency",
+    "Content|marketing",
+    "Social media|management",
+    "Kleuradvies",
+    "Maatadvies",
+    "Outfit van|de dag",
+    "Kledinghuur",
+    "Samen|shoppen",
+    "Tweedehands",
+    "Lookbook",
+    "Klantenclub",
+    "Feestkleding",
+    "Wasadvies",
+    "Kast|opruimen",
+    "Reparatie",
+    "Verlanglijst",
+    "Cadeauhulp",
+    "Koffer|inpakken"
+   ],
+   "slot": "Jouw verbeelding wordt jouw business"
+  },
   "winst": [
-   [
-    "Je idee is snel live",
-    "We beginnen klein. Je klanten gebruiken de eerste versie en jij ziet wat ze ervan vinden."
-   ],
-   [
-    "Jij hebt tijd voor je klant",
-    "De agents bouwen, testen en werken bij. Jij praat met klanten en bedenkt wat je product beter maakt."
-   ],
+   ["Je idee is snel live", "We beginnen klein. Je klanten gebruiken de eerste versie en jij ziet wat ze ervan vinden."],
+   ["Jij hebt tijd voor je klant", "De agents bouwen, testen en werken bij. Jij praat met klanten en bedenkt wat je product beter maakt."],
    [
     "Je geld gaat naar groei",
     "Je investeert in een beter product en een betere klantbeleving. Heb je een nieuwe wens, dan geef je de agents een nieuwe opdracht."
    ],
-   [
-    "Het is van jou",
-    "Het systeem en de code zijn jouw eigendom. Je bouwt door in je eigen tempo, met of zonder ons."
-   ]
+   ["Het is van jou", "Het systeem en de code zijn jouw eigendom. Je bouwt door in je eigen tempo, met of zonder ons."]
   ],
   "duur_kop": "Zo snel waren wij van idee tot live",
-  "duur": [
-   [
-    "Change Game",
-    "1 dag",
-    1
-   ],
-   [
-    "Plinkie",
-    "6 weken",
-    42
-   ],
-   [
-    "Bonnenmonster",
-    "21 weken",
-    147
-   ]
-  ],
+  "duur": [["Change Game", "1 dag", 1], ["Plinkie", "6 weken", 42], ["Bonnenmonster", "21 weken", 147]],
   "casussen": "Lees de casussen",
-  "oplevert": [
-   "Wat levert het je op?",
-   "3 minuten"
-  ]
+  "oplevert": ["Wat levert het je op?", "3 minuten"]
  },
  "niet_gevonden": [
   "Deze pagina bestaat niet",

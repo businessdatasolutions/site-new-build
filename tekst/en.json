@@ -130,7 +130,11 @@
    ]
   }
  ],
- "voor_wie": ["For", "entrepreneurs", "with vision"],
+ "voor_wie": [
+  "For",
+  "entrepreneurs",
+  "with vision"
+ ],
  "h1": [
   "What was impossible yesterday,",
   "you build today.",
@@ -243,72 +247,116 @@
    "An AI agent is software that takes its own steps towards a goal. A chatbot gives you an answer. An agent does the work and checks the result."
   ],
   "wens_kop": "How one wish becomes real",
-  "wens_tekst": "An example from Plinkie, our comparison site for private car lease.",
-  "volg": "Follow the wish",
-  "weer": "Play again",
+  "wens_tekst": "Imagine: you sell clothes in your own web shop and you get an idea for a new feature.",
   "wens": [
-   [
-    "You",
-    "ask: \"Let visitors sort by driving range.\""
-   ],
-   [
-    "Agents",
-    "make a plan and build it."
-   ],
-   [
-    "Agents",
-    "test if it works."
-   ],
-   [
-    "You",
-    "look at it and approve it."
-   ],
-   [
-    "Live:",
-    "your customers use it."
-   ]
+   ["You", "give the task: \"Make a bar with all the colours of my products.\""],
+   ["Designer", "checks the documentation and writes down the feature, the requirements and the design."],
+   ["Builder", "makes the colour bar."],
+   ["Tester", "checks everything and finds two things that can be better."],
+   ["Improver", "solves them. The tester approves the result."],
+   ["You", "compare old and new and click Launch. Your customers use it."]
   ],
+  "demo": {
+   "stappen": [
+    "This is your web shop",
+    "You give the task",
+    "First the agents write down what they will make",
+    "Then they build, test and improve",
+    "Compare old and new",
+    "Your new feature is live. Choose a colour!",
+    "Next idea: more colours at once",
+    "Next idea: try it on",
+    "Keep growing"
+   ],
+   "knoppen": ["Give the task", "", "", "", "Launch", "Next idea", "Next idea", "Next idea", "Play again"],
+   "pauze": "Pause",
+   "verder": "Continue",
+   "resultaat": "Go to the result",
+   "idee": [
+    "Would my customers like to see all the colours of all my products in one bar?",
+    "My customers want to choose more than one colour at once.",
+    "My customers want to see how clothes look on a person."
+   ],
+   "opdracht_kop": "Your task",
+   "opdracht": "Make a colour bar with all the colours of all my products. When customers click a colour, they see all the clothes in that colour.",
+   "doc": [
+    ["Documentation", "Checked: matches the web shop"],
+    ["Feature", "Customers choose a colour and see all the clothes in that colour"],
+    ["Requirement", "Blue shows T-shirt, sweater, trousers and dress"],
+    ["Design", "Each colour has its name next to it"]
+   ],
+   "agents": ["Designer", "Builder", "Tester", "Improver"],
+   "klaar": [
+    "Feature, requirements and design are ready",
+    "Colour bar built",
+    "Everything works, two things can be better",
+    "Your choice is kept and the bar fits on one line",
+    "Approved"
+   ],
+   "minuten": "minutes",
+   "winkel": "Your web shop",
+   "nu": "Now",
+   "nieuw": "New",
+   "live": "Live",
+   "afdeling": "Department",
+   "groepen": ["All", "Women", "Men"],
+   "kleur": "Colour",
+   "alle": "all",
+   "leeg": "No clothes in this colour. Choose a different colour or department.",
+   "producten": ["Cotton T-shirt", "Wool sweater", "Straight trousers", "Summer dress", "Short jacket", "Pleated skirt", "Basic T-shirt", "Fine sweater"],
+   "kleuren": {
+    "zwart": "black",
+    "grijs": "grey",
+    "wit": "white",
+    "zand": "sand",
+    "bruin": "brown",
+    "rood": "red",
+    "roze": "pink",
+    "oker": "ochre",
+    "groen": "green",
+    "blauw": "blue"
+   },
+   "persoon": "Who tries it on?",
+   "stukken": {"shirt": "T-shirt", "broek": "Trousers"},
+   "draai": "Turn",
+   "beeld": "{naam} wears: {kleding}",
+   "boom": [
+    "Fashion show",
+    "Swap|event",
+    "Accessories",
+    "Made to|measure",
+    "Personal|stylist",
+    "Influencer|agency",
+    "Content|marketing",
+    "Social media|management",
+    "Colour|advice",
+    "Size advice",
+    "Outfit of|the day",
+    "Clothing|rental",
+    "Shop|together",
+    "Second-hand",
+    "Lookbook",
+    "Customer|club",
+    "Party wear",
+    "Laundry|tips",
+    "Wardrobe|clear-out",
+    "Repairs",
+    "Wish list",
+    "Gift help",
+    "Packing|help"
+   ],
+   "slot": "Your imagination becomes your business"
+  },
   "winst": [
-   [
-    "Your idea goes live soon",
-    "We start small. Your customers use the first version and you see what they think of it."
-   ],
-   [
-    "You have time for your customer",
-    "The agents build, test and update. You talk to customers and decide what makes your product better."
-   ],
-   [
-    "Your money goes to growth",
-    "You invest in a better product and a better customer experience. For each new wish, you give the agents a new task."
-   ],
-   [
-    "It is yours",
-    "You own the system and the code. You continue at your own pace, with or without us."
-   ]
+   ["Your idea goes live soon", "We start small. Your customers use the first version and you see what they think of it."],
+   ["You have time for your customer", "The agents build, test and update. You talk to customers and decide what makes your product better."],
+   ["Your money goes to growth", "You invest in a better product and a better customer experience. For each new wish, you give the agents a new task."],
+   ["It is yours", "You own the system and the code. You continue at your own pace, with or without us."]
   ],
   "duur_kop": "How fast we went from idea to live",
-  "duur": [
-   [
-    "Change Game",
-    "1 day",
-    1
-   ],
-   [
-    "Plinkie",
-    "6 weeks",
-    42
-   ],
-   [
-    "Bonnenmonster",
-    "21 weeks",
-    147
-   ]
-  ],
+  "duur": [["Change Game", "1 day", 1], ["Plinkie", "6 weeks", 42], ["Bonnenmonster", "21 weeks", 147]],
   "casussen": "Read the cases",
-  "oplevert": [
-   "What do you get from it?",
-   "3 minutes"
-  ]
+  "oplevert": ["What do you get from it?", "3 minutes"]
  },
  "niet_gevonden": [
   "This page does not exist",
