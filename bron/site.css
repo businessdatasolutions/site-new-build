@@ -177,8 +177,10 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .toneel>*{min-width:0}
 .toneel fieldset{min-width:0;margin:0;padding:0;border:0}
 .toneel .weg{visibility:hidden}
-.idee-wolk{justify-self:start;max-width:36rem;padding:.8rem 1.15rem;background:#fff;border:2px solid var(--zwart);border-radius:1.4rem 1.4rem 1.4rem 0}
-.opdracht{max-width:44rem;padding:1rem 1.25rem;background:#fff;border:2px solid var(--zwart);border-radius:6px}
+.zegt{display:flex;align-items:flex-end;gap:.6rem;max-width:46rem}
+.zegt svg{flex:none;width:2.75rem;height:2.75rem;padding:.45rem;background:#fff;border:2px solid var(--zwart);border-radius:50%;fill:var(--zwart)}
+.zegt p{padding:.9rem 1.25rem 1rem;background:var(--zwart);color:#fff;border-radius:1.4rem 1.4rem 1.4rem 0;font-size:clamp(1.125rem,2.2vw,1.3rem);font-weight:600;line-height:1.35;text-wrap:pretty}
+.zegt b{display:block;margin-bottom:.2rem;font-size:.9375rem;font-weight:400;color:#d9d3c4}
 .twee{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.6rem,2vw,1.5rem);align-items:start}
 .twee.bouw{grid-template-columns:minmax(0,1fr)}
 @media (min-width:56rem){.twee.bouw{grid-template-columns:repeat(2,minmax(0,1fr))}}

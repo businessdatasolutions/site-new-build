@@ -25,10 +25,12 @@ function winkel({ naam = t.winkel, balk = '', live = false, afdeling = true, inh
   return `<div class="winkel${live ? ' live' : ''}"${live ? '' : ' inert'}><p class="raam"><u></u><u></u><u></u><span>${naam}</span>${live ? `<b>${t.live}</b>` : ''}</p><div class="etalage">${menu}${balk}${inhoud}</div></div>`;
 }
 const balkje = n => `<p class="balkje">${kleuren.map((k, i) => `<i style="background:${d.kleuren[k]}"${i < n ? '' : ' class="weg"'}></i>`).join('')}</p>`;
-const kleurbalk = meer => groepje('kleurbalk', t.kleur, (meer ? '' : optie('radio', 'kleur', '', !keuze.length, `<i class="alle"></i>${t.alle}`)) +
+const kleurbalk = meer => groepje('kleurbalk', t.kleur, optie(meer ? 'checkbox' : 'radio', 'kleur', '', !keuze.length, `<i class="alle"></i>${t.alle}`) +
   kleuren.map(k => optie(meer ? 'checkbox' : 'radio', 'kleur', k, keuze.includes(k), staal(k) + t.kleuren[k])).join(''));
-const idee = i => `<p class="idee-wolk">${t.idee[i]}</p>`;
-const opdrachtblok = () => `<div class="opdracht"><b>${t.opdracht_kop}</b><p>${t.opdracht}</p></div>`;
+// Wat de ondernemer zegt: een zwarte ballon met een poppetje, zodat hij niet op een deel van de webshop lijkt.
+const zegt = (label, tekst) => `<div class="zegt"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4.2"/><path d="M3.5 21a8.5 8.5 0 0 1 17 0z"/></svg><p><b>${label}</b>${tekst}</p></div>`;
+const idee = i => zegt(t.idee_kop, t.idee[i]);
+const opdrachtblok = () => zegt(t.opdracht_kop, t.opdracht);
 
 /* Het werk van de agents. teken(s) hoort bij precies één tijd op de klok. */
 const banen = () => `<ul class="banen">${t.agents.map((a, i) => `<li><b>${a}</b><span class="spoor">${regels.map(([van, , wie], r) => wie === i ? `<i data-r="${r}" style="left:${van / tot * 100}%"></i>` : '').join('')}</span><span class="klaar"></span></li>`).join('')}</ul>`;
@@ -136,7 +138,12 @@ toneel.addEventListener('input', ({ target: { name, value } }) => {
   if (name === 'wie') { wie = value; hoek = 0; toneel.querySelector('[name=hoek]').value = 0; toneel.querySelector('.keuzes').innerHTML = kleurkeuzes(); return verf(); }
   if (d.stukken.includes(name)) { kleding[wie][name] = value; return verf(); }
   if (name === 'groep') groep = +value;
-  if (name === 'kleur') keuze = [...toneel.querySelectorAll('[name=kleur]:checked')].map(i => i.value).filter(Boolean);
+  if (name === 'kleur') {
+    // Geen kleur gekozen is hetzelfde als 'alle': die knop zet de andere uit en gaat vanzelf aan en uit.
+    const knoppen = [...toneel.querySelectorAll('[name=kleur]')];
+    keuze = value ? knoppen.filter(i => i.checked && i.value).map(i => i.value) : [];
+    knoppen.forEach(i => { i.checked = i.value ? keuze.includes(i.value) : !keuze.length; });
+  }
   const html = lijst();
   toneel.querySelector('.etalage ul').innerHTML = html;
   toneel.querySelector('.leeg').textContent = html ? '' : t.leeg;

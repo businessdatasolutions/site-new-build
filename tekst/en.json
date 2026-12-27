@@ -281,6 +281,7 @@
     "My customers want to choose more than one colour at once.",
     "My customers want to see how clothes look on a person."
    ],
+   "idee_kop": "Your idea",
    "opdracht_kop": "Your task",
    "opdracht": "Make a colour bar with all the colours of all my products. When customers click a colour, they see all the clothes in that colour.",
    "doc": [
