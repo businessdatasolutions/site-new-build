@@ -149,9 +149,9 @@ toneel.addEventListener('input', ({ target: { name, value } }) => {
   toneel.querySelector('.leeg').textContent = html ? '' : t.leeg;
 });
 
-const boom = () => `<div class="boom"><div><img src="${basis}beeld/ideeenboom.webp" width="1600" height="1208" alt=""><ul>${t.boom.map((w, i) => {
+const boom = () => `<div class="boom"><div><img src="${basis}beeld/ideeenboom.webp" width="1600" height="1209" alt=""><ul>${t.boom.map((w, i) => {
   const [x, y, maat, smal] = d.bladeren[i];
-  return `<li class="${maat}${smal ? ' t' : ''}" style="left:${x / 16}%;top:${y / 11.1}%">${w.replace('|', ' <br>')}</li>`;
+  return `<li class="${maat}${smal ? ' t' : ''}" style="left:${x / 16}%;top:${y / 12.09}%">${w.replace('|', ' <br>')}</li>`;
 }).join('')}</ul></div></div><p class="slot">${t.slot}</p><p class="slotknop"><a class="knop" href="#kennismaken">${d.knop}</a></p>`;
 
 const live = meer => winkel({ live: true, balk: kleurbalk(meer), inhoud: `<ul>${lijst()}</ul><p class="leeg" role="status"></p>` });
@@ -189,8 +189,8 @@ function ga(n) {
 }
 // Staat de demo laag of valt het toneel onder de rand van het scherm, dan schuift de demo na een klik in beeld.
 const inZicht = () => {
-  const boven = kop.getBoundingClientRect().top;
-  if (boven > innerHeight / 3 || (boven > 40 && toneel.getBoundingClientRect().bottom > innerHeight)) kop.scrollIntoView({ behavior: stil.matches ? 'auto' : 'smooth' });
+  const vak = vind('.speel'), { top: boven, bottom: onder } = vak.getBoundingClientRect();
+  if (boven > innerHeight / 3 || (boven > 40 && onder > innerHeight)) vak.scrollIntoView({ behavior: stil.matches ? 'auto' : 'smooth' });
 };
 hoofd.addEventListener('click', () => { if (stap === 0) start(); else ga((stap + 1) % 9); requestAnimationFrame(inZicht); });
 rust.addEventListener('click', () => { pauze = !pauze; rust.textContent = pauze ? t.verder : t.pauze; });
