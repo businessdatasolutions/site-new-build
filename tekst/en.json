@@ -41,6 +41,8 @@
   "hulp": "Which problem will you solve?\nWhat will you build?\nWhat is your ambition?",
   "naam": "Your name",
   "mail": "Your email address",
+  "website": "Your website",
+  "optioneel": "optional",
   "onderwerp": "New idea from the website (English)",
   "bezig": "Sending…",
   "dank": "We have your idea. You will get an answer from Witek within one working day.",
@@ -144,7 +146,7 @@
  "uitleg": "With an AI system that does the work, so that you can focus fully on your customer and your product.",
  "c_kop": "From idea to live",
  "c_link": "Read the case",
- "c_vraag": ["How can it be that fast?", "Imagine you want a colour bar in your web shop. See how the agents build it.", "Watch the agents at work"],
+ "c_vraag": ["How can it be that fast?", "Imagine you want to add a new feature to your website. See how the agents build it.", "Watch the agents at work"],
  "pr_noot": "Plinkie and Bonnenmonster are products of Business Data Solutions.",
  "cr": [
   "carousel",
@@ -157,7 +159,7 @@
   "kop": "Privacy statement",
   "titel": "Privacy statement · Business Data Solutions",
   "omschrijving": "Which data Business Data Solutions gets from you, how we use it and what your rights are.",
-  "datum": "Last changed on 26 December 2026",
+  "datum": "Last changed on 27 December 2026",
   "link": "Privacy statement",
   "bij": "We use your data to answer you. Read the",
   "intro": "When you send us your idea, we get your data. This page tells you what we do with it. We do not sell it and we do not use it for advertising.",
@@ -173,17 +175,17 @@
     "Which data do we get?",
     [
      [
-      "From the form: your idea, your name and your email address.",
+      "From the form: your idea, your name, your email address and, if you fill it in, your website.",
       "If you email us: your email address and what you write in your message.",
       "If you visit the site: your IP address. Our web host keeps it for security."
      ],
-     "You do not have to fill in anything. But without your email address we cannot answer you. Do not put confidential information in your first message."
+     "For the form we need your idea, name and email address. Without your email address we cannot answer you. You do not have to fill in your website. Do not put confidential information in your first message."
     ]
    ],
    [
     "How do we use it?",
     [
-     "We use your idea, name and email address to answer you and to discuss if we can build something for you. We may do this because you ask us to, and because it is necessary for a possible contract (Article 6(1)(b) of the GDPR).",
+     "We use your idea, name, email address and website to answer you and to discuss if we can build something for you. We may do this because you ask us to, and because it is necessary for a possible contract (Article 6(1)(b) of the GDPR).",
      "Your IP address is processed to keep the site secure. That is our legitimate interest (Article 6(1)(f) of the GDPR).",
      "We do not make automated decisions about you."
     ]

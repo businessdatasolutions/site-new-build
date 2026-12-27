@@ -55,7 +55,8 @@ def slot(t, privacy):
             f'<form class="idee" action="{FORMSPREE}" method="post" aria-labelledby="k-kop" data-bezig="{f["bezig"]}" data-fout="{f["fout"]}">'
             f'<label for="f-idee">{f["idee"]}</label><textarea id="f-idee" name="message" rows="5" placeholder="{f["hulp"]}" maxlength="5000" required></textarea>'
             f'<div class="twee"><p><label for="f-naam">{f["naam"]}</label><input id="f-naam" name="name" autocomplete="name" maxlength="100" required></p>'
-            f'<p><label for="f-mail">{f["mail"]}</label><input id="f-mail" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="200" required></p></div>'
+            f'<p><label for="f-mail">{f["mail"]}</label><input id="f-mail" name="email" type="email" autocomplete="email" autocapitalize="none" spellcheck="false" maxlength="200" required></p>'
+            f'<p class="breed"><label for="f-website">{f["website"]} <span>({f["optioneel"]})</span></label><input id="f-website" name="website" inputmode="url" autocomplete="url" autocapitalize="none" spellcheck="false" maxlength="200"></p></div>'
             f'<input type="hidden" name="_subject" value="{f["onderwerp"]}">'
             + ('<input type="hidden" name="proef" value="geen script">' if "proef" in t else "") +
             f'<p class="val" aria-hidden="true"><label>Laat leeg <input name="_gotcha" tabindex="-1" autocomplete="off"></label></p>'

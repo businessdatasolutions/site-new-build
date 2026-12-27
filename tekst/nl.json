@@ -41,6 +41,8 @@
   "hulp": "Welk probleem ga je oplossen?\nWat ga je bouwen?\nWat is je ambitie?",
   "naam": "Je naam",
   "mail": "Je e-mailadres",
+  "website": "Je website",
+  "optioneel": "optioneel",
   "onderwerp": "Nieuw idee via de website",
   "bezig": "Versturen…",
   "dank": "Je idee is binnen. Je krijgt binnen één werkdag antwoord van Witek.",
@@ -144,7 +146,7 @@
  "uitleg": "Met een AI-systeem dat het werk uitvoert, zodat jij je volop richt op je klant en je product.",
  "c_kop": "Van idee tot live",
  "c_link": "Lees de casus",
- "c_vraag": ["Hoe kan dat zo snel?", "Stel: je wilt een kleurenbalk in je webshop. Zie hoe de agents hem bouwen.", "Kijk mee met de agents"],
+ "c_vraag": ["Hoe kan dat zo snel?", "Stel: je wilt een nieuwe functie toevoegen aan je website. Zie hoe de agents die bouwen.", "Kijk mee met de agents"],
  "pr_noot": "Plinkie en Bonnenmonster zijn producten van Business Data Solutions.",
  "cr": [
   "carrousel",
@@ -157,7 +159,7 @@
   "kop": "Privacyverklaring",
   "titel": "Privacyverklaring · Business Data Solutions",
   "omschrijving": "Welke gegevens Business Data Solutions van je krijgt, waarvoor we ze gebruiken en wat je rechten zijn.",
-  "datum": "Laatst gewijzigd op 26-12-2026",
+  "datum": "Laatst gewijzigd op 27-12-2026",
   "link": "Privacyverklaring",
   "bij": "We gebruiken je gegevens om je te antwoorden. Lees de",
   "intro": "Stuur je ons je idee, dan krijgen we je gegevens. Hier lees je wat we daarmee doen. We verkopen ze niet en gebruiken ze niet voor reclame.",
@@ -173,17 +175,17 @@
     "Welke gegevens krijgen we?",
     [
      [
-      "Via het formulier: je idee, je naam en je e-mailadres.",
+      "Via het formulier: je idee, je naam, je e-mailadres en, als je die invult, je website.",
       "Als je ons mailt: je e-mailadres en wat je in je bericht zet.",
       "Als je de site bezoekt: je IP-adres. Onze webhost bewaart dat voor de beveiliging."
      ],
-     "Je bent niet verplicht om iets in te vullen. Zonder je e-mailadres kunnen we je alleen niet antwoorden. Zet geen vertrouwelijke informatie in je eerste bericht."
+     "Voor het formulier hebben we je idee, naam en e-mailadres nodig. Zonder je e-mailadres kunnen we je niet antwoorden. Je website invullen hoeft niet. Zet geen vertrouwelijke informatie in je eerste bericht."
     ]
    ],
    [
     "Waarvoor gebruiken we ze?",
     [
-     "We gebruiken je idee, naam en e-mailadres om je te antwoorden en om te bespreken of we iets voor je kunnen bouwen. Dat mag, omdat je ons daar zelf om vraagt en het nodig is voor een mogelijke opdracht (artikel 6 lid 1 onder b van de AVG).",
+     "We gebruiken je idee, naam, e-mailadres en website om je te antwoorden en om te bespreken of we iets voor je kunnen bouwen. Dat mag, omdat je ons daar zelf om vraagt en het nodig is voor een mogelijke opdracht (artikel 6 lid 1 onder b van de AVG).",
      "Je IP-adres wordt verwerkt om de site veilig te houden. Dat is ons gerechtvaardigd belang (artikel 6 lid 1 onder f van de AVG).",
      "We nemen geen automatische besluiten over je."
     ]

@@ -104,8 +104,9 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .idee label{display:block;margin-bottom:.35rem;font-weight:600}
 .idee textarea,.idee input{display:block;width:100%;min-height:3rem;padding:.7rem .85rem;font:inherit;color:inherit;background:#fff;border:2px solid var(--zwart);border-radius:6px}
 .idee textarea{resize:vertical}
-.idee .twee{display:grid;gap:1.25rem;margin-top:1.25rem}
-@media (min-width:44rem){.idee .twee{grid-template-columns:1fr 1fr}}
+.idee .twee{display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;margin-top:1.25rem}
+.idee label span{font-weight:400}
+@media (min-width:44rem){.idee .twee{grid-template-columns:1fr 1fr}.idee .breed{grid-column:1/-1}}
 .idee .val{position:absolute;left:-99rem}
 .idee .knop:disabled{opacity:.6;cursor:progress}
 .idee .fout:not(:empty){margin-top:1rem;font-weight:600}
