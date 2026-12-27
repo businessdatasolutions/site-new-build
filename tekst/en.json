@@ -252,7 +252,7 @@
   "wens_kop": "How one wish becomes real",
   "wens_tekst": "Imagine: you sell clothes in your own web shop and you get an idea for a new feature.",
   "wens": [
-   ["You", "give the task: \"Make a bar with all the colours of my products.\""],
+   ["You", "give the task: \"Make a colour bar with all the colours of all my products. When customers click a colour, they see all the clothes in that colour.\""],
    ["Designer", "checks the documentation and writes down the feature, the requirements and the design."],
    ["Builder", "makes the colour bar."],
    ["Tester", "checks everything and finds two things that can be better."],

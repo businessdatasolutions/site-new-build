@@ -252,7 +252,7 @@
   "wens_kop": "Zo wordt één wens werkelijkheid",
   "wens_tekst": "Stel: je verkoopt kleding in je eigen webshop en je krijgt een idee voor een nieuwe functie.",
   "wens": [
-   ["Jij", "geeft de opdracht: \"Maak een balk met alle kleuren van mijn producten.\""],
+   ["Jij", "geeft de opdracht: \"Maak een kleurenbalk met alle kleuren van al mijn producten. Klikt een klant op een kleur, dan ziet hij alle kleding in die kleur.\""],
    ["Ontwerper", "controleert de documentatie en schrijft de functie, de eisen en het ontwerp op."],
    ["Bouwer", "maakt de kleurenbalk."],
    ["Tester", "controleert alles en vindt twee dingen die beter kunnen."],
