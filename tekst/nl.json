@@ -61,6 +61,23 @@
  ],
  "projecten": [
   {
+   "id": "change-game",
+   "naam": "Change Game",
+   "wat": "Interactieve serious game met AI voor studenten van een hogeschool",
+   "alt": "Beeld van het spel: een 3D-werkvloer met medewerkers, en het verschil tussen wat Ria zegt en wat Ria denkt.",
+   "delen": [
+    "Studenten leren de theorie over verandermanagement, maar oefenen zelden het gesprek met werknemers die weerstand hebben.",
+    "Een spel in de browser met zes AI-personages op een 3D-werkvloer. De student voert het gesprek in eigen woorden en ziet achteraf wat iemand dacht maar niet zei.",
+    "Het spel staat live. Na een uur krijgt de student een persoonlijk rapport met fragmenten uit het eigen spel."
+   ],
+   "kaart": [
+    "1 dag",
+    "",
+    "Oefen het gesprek dat je liever uitstelt",
+    "Interactieve serious game met AI voor studenten van een hogeschool."
+   ]
+  },
+  {
    "id": "plinkie",
    "naam": "Plinkie",
    "wat": "Private lease van elektrische auto's vergelijken",
@@ -112,23 +129,6 @@
     "tot in de Play Store",
     "Nooit meer bonnetjes overtypen",
     "Bonnenmonster leest de winkel, het bedrag en de btw van elke bon. Gemaakt voor zzp'ers."
-   ]
-  },
-  {
-   "id": "change-game",
-   "naam": "Change Game",
-   "wat": "Interactieve serious game met AI voor studenten van een hogeschool",
-   "alt": "Beeld van het spel: een 3D-werkvloer met medewerkers, en het verschil tussen wat Ria zegt en wat Ria denkt.",
-   "delen": [
-    "Studenten leren de theorie over verandermanagement, maar oefenen zelden het gesprek met werknemers die weerstand hebben.",
-    "Een spel in de browser met zes AI-personages op een 3D-werkvloer. De student voert het gesprek in eigen woorden en ziet achteraf wat iemand dacht maar niet zei.",
-    "Het spel staat live. Na een uur krijgt de student een persoonlijk rapport met fragmenten uit het eigen spel."
-   ],
-   "kaart": [
-    "1 dag",
-    "",
-    "Oefen het gesprek dat je liever uitstelt",
-    "Interactieve serious game met AI voor studenten van een hogeschool."
    ]
   }
  ],

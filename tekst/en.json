@@ -61,6 +61,23 @@
  ],
  "projecten": [
   {
+   "id": "change-game",
+   "naam": "Change Game",
+   "wat": "An interactive serious game with AI for students at a university of applied sciences",
+   "alt": "A scene from the game, in Dutch: a 3D workplace with employees, and the difference between what Ria says and what Ria thinks.",
+   "delen": [
+    "Students learn the theory of change management but rarely get to practise talking to employees who resist change.",
+    "A browser game with six AI characters in a 3D workplace. Students hold the conversation in their own words, then see what each person was thinking but didn't say.",
+    "The game is live. After an hour, each student gets a personal report with excerpts from their own game."
+   ],
+   "kaart": [
+    "1 day",
+    "",
+    "Practise the conversation you'd rather put off",
+    "An interactive serious game with AI for students at a university of applied sciences."
+   ]
+  },
+  {
    "id": "plinkie",
    "naam": "Plinkie",
    "wat": "Comparing personal leases for electric cars",
@@ -112,23 +129,6 @@
     "to the Play Store",
     "Never type up a receipt again",
     "Bonnenmonster reads the shop, total and VAT on every receipt. Made for freelancers."
-   ]
-  },
-  {
-   "id": "change-game",
-   "naam": "Change Game",
-   "wat": "An interactive serious game with AI for students at a university of applied sciences",
-   "alt": "A scene from the game, in Dutch: a 3D workplace with employees, and the difference between what Ria says and what Ria thinks.",
-   "delen": [
-    "Students learn the theory of change management but rarely get to practise talking to employees who resist change.",
-    "A browser game with six AI characters in a 3D workplace. Students hold the conversation in their own words, then see what each person was thinking but didn't say.",
-    "The game is live. After an hour, each student gets a personal report with excerpts from their own game."
-   ],
-   "kaart": [
-    "1 day",
-    "",
-    "Practise the conversation you'd rather put off",
-    "An interactive serious game with AI for students at a university of applied sciences."
    ]
   }
  ],
