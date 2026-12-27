@@ -228,13 +228,15 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .paskamer fieldset+fieldset,.keuzes{margin-top:1rem}
 @container (min-width:40rem){.paskamer{grid-template-columns:minmax(0,20rem) minmax(0,1fr);align-items:center;gap:2rem}}
 
-.boom{container-type:inline-size;overflow:hidden}.boom>div{position:relative}
+/* De boom past met kop en knop in het venster: de breedte volgt uit de hoogte die overblijft. Onderaan valt een stuk stam weg (1110 van 1208). */
+.boom{container:boom/inline-size;overflow:hidden}
+.boom>div{--past:calc((100svh - 12rem)*1600/1110);container-type:inline-size;position:relative;left:50%;transform:translateX(-50%);width:clamp(50rem,var(--past),100%);aspect-ratio:1600/1110;overflow:hidden}
 .boom img{display:block;width:100%;height:auto}
 .boom li{position:absolute;transform:translate(-50%,-50%);font-weight:600;line-height:1.1;text-align:center;white-space:nowrap}
 .boom .g{font-size:1.65cqw}.boom .m{font-size:1.3cqw}.boom .k{font-size:1.2cqw}
 /* Smal: alleen het midden van de boom, met minder woorden en grotere letters */
-@container (max-width:900px){.boom>div{width:240%;margin-left:-70%}.boom li{display:none}.boom li.t{display:block;font-size:max(11px,3.2cqw)}}
-@container (max-width:300px){.boom li.t.m{display:none}}
+@container boom (max-width:900px){.boom>div{width:clamp(150%,var(--past),240%)}.boom li{display:none}.boom li.t{display:block;font-size:max(11px,1.33cqw)}}
+@container boom (max-width:300px){.boom li.t.m{display:none}}
 .slot{text-align:center;font-size:clamp(1.6rem,1.2rem + 1.8vw,2.25rem);font-weight:700;line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
 .slotknop{text-align:center}.slotknop .knop{margin-top:0}
 

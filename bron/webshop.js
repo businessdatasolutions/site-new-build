@@ -118,7 +118,7 @@ toneel.addEventListener('input', ({ target: { name, value } }) => {
 
 const boom = () => `<div class="boom"><div><img src="${basis}beeld/ideeenboom.webp" width="1600" height="1208" alt=""><ul>${t.boom.map((w, i) => {
   const [x, y, maat, smal] = d.bladeren[i];
-  return `<li class="${maat}${smal ? ' t' : ''}" style="left:${x / 16}%;top:${y / 12.08}%">${w.replace('|', ' <br>')}</li>`;
+  return `<li class="${maat}${smal ? ' t' : ''}" style="left:${x / 16}%;top:${y / 11.1}%">${w.replace('|', ' <br>')}</li>`;
 }).join('')}</ul></div></div><p class="slot">${t.slot}</p><p class="slotknop"><a class="knop" href="#kennismaken">${d.knop}</a></p>`;
 
 const live = meer => winkel({ live: true, balk: kleurbalk(meer), inhoud: `<ul>${lijst()}</ul><p class="leeg" role="status"></p>` });
