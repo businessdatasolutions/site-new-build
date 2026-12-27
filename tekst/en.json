@@ -263,7 +263,7 @@
    "stappen": [
     "This is your web shop",
     "You give the task",
-    "First the agents write down what they will make",
+    "First the agents document what they will build and how",
     "Then they build, test and improve",
     "Compare old and new",
     "Your new feature is live. Choose a colour!",
@@ -271,7 +271,8 @@
     "Next idea: try it on",
     "Keep growing"
    ],
-   "knoppen": ["Give the task", "", "", "", "Launch", "Next idea", "Next idea", "Next idea", "Play again"],
+   "knoppen": ["Give the task", "", "", "", "Done! Click Launch", "Next idea", "Next idea", "Next idea", "Play again"],
+   "bezig": ["Task received…", "The designer documents…", "The builder builds…", "The tester tests…", "The improver improves…"],
    "pauze": "Pause",
    "verder": "Continue",
    "resultaat": "Go to the result",
@@ -295,6 +296,17 @@
     "Everything works, two things can be better",
     "Your choice is kept and the bar fits on one line",
     "Approved"
+   ],
+   "spel": [
+    "The builder adds colour after colour",
+    "Test: choose blue",
+    "To improve: choice is lost, bar too long",
+    "The improver fixes two things",
+    "Fixed: the choice is kept",
+    "Fixed: the bar fits on one line",
+    "Test: choose red",
+    "Test: red for women",
+    "The choice is kept"
    ],
    "minuten": "minutes",
    "winkel": "Your web shop",

@@ -10,7 +10,7 @@
   {"vorm": "heren", "groep": 2, "kleuren": ["grijs", "rood", "wit"]},
   {"vorm": "trui", "groep": 1, "kleuren": ["roze", "zand", "oker"]}
  ],
- "klok": {"tot": 504, "duur": 17, "lezen": 4, "opdracht": 2, "regels": [[0, 80, 0], [80, 153, 1], [153, 247, 2], [247, 405, 3], [405, 504, 2]]},
+ "klok": {"tot": 504, "duur": 13, "lezen": 2.5, "opdracht": 1.5, "spel": [[80, "", 0, 1, ""], [156, "blauw", 0, 1, ""], [190, "", 0, 1, "fout"], [250, "", 0, 1, ""], [290, "blauw", 0, 1, "goed"], [350, "blauw", 0, 0, "goed"], [408, "rood", 0, 0, ""], [438, "rood", 1, 0, ""], [470, "rood", 1, 0, "goed"]], "regels": [[0, 80, 0], [80, 153, 1], [153, 247, 2], [247, 405, 3], [405, 504, 2]]},
  "personen": {"chloe": {"shirt": "bruin", "broek": "blauw"}, "matt": {"shirt": "zwart", "broek": "zand"}, "amara": {"shirt": "oker", "broek": "zwart"}, "kenji": {"shirt": "rood", "broek": "grijs"}},
  "bladeren": [
   [287, 322, "g", 0],

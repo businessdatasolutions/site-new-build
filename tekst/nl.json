@@ -263,7 +263,7 @@
    "stappen": [
     "Dit is jouw webshop",
     "Je geeft de opdracht",
-    "De agents schrijven eerst op wat er komt",
+    "De agents documenteren eerst wat ze gaan bouwen en hoe",
     "Dan bouwen, testen en verbeteren ze",
     "Vergelijk oud en nieuw",
     "Je nieuwe functie is live. Kies een kleur!",
@@ -271,7 +271,8 @@
     "Volgend idee: kleding passen",
     "Blijf groeien"
    ],
-   "knoppen": ["Geef de opdracht", "", "", "", "Launch", "Volgend idee", "Volgend idee", "Volgend idee", "Nog een keer"],
+   "knoppen": ["Geef de opdracht", "", "", "", "Klaar! Klik op Launch", "Volgend idee", "Volgend idee", "Volgend idee", "Nog een keer"],
+   "bezig": ["Opdracht ontvangen…", "De ontwerper documenteert…", "De bouwer bouwt…", "De tester test…", "De verbeteraar verbetert…"],
    "pauze": "Pauze",
    "verder": "Verder",
    "resultaat": "Naar het resultaat",
@@ -295,6 +296,17 @@
     "Alles werkt, twee dingen kunnen beter",
     "Je keuze blijft staan en de balk past op één regel",
     "Goedgekeurd"
+   ],
+   "spel": [
+    "De bouwer zet er kleur voor kleur in",
+    "Test: kies blauw",
+    "Kan beter: keuze verdwijnt, balk te lang",
+    "De verbeteraar lost twee dingen op",
+    "Opgelost: de keuze blijft staan",
+    "Opgelost: de balk past op één regel",
+    "Test: kies rood",
+    "Test: rood bij Dames",
+    "De keuze blijft staan"
    ],
    "minuten": "minuten",
    "winkel": "Jouw webshop",

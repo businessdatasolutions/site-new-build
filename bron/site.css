@@ -169,6 +169,10 @@ h3,dt{font-size:1.125rem;font-weight:600}
 .hoofd{font:inherit;font-weight:600;background:var(--zwart);color:#fff;border:2px solid var(--zwart);border-radius:6px;cursor:pointer}
 .hoofd:hover{background:#3a3a3a}.hoofd[hidden]{display:none}
 [data-stap="9"] .hoofd{background:#fff;color:inherit}[data-stap="9"] .hoofd:hover{background:var(--creme)}
+.wacht{position:relative;display:flex;align-items:center;min-width:min(100%,17rem);min-height:3rem;padding:.6rem 1.25rem;overflow:hidden;background:#fff;border:2px solid var(--zwart);border-radius:6px;font-weight:600}
+.wacht[hidden]{display:none}.wacht span{position:relative}
+.wacht i{position:absolute;inset:0;background:linear-gradient(#d9d3c4,#d9d3c4) left/calc(var(--vul,0)*100%) 100% no-repeat}
+[data-stap="5"] .hoofd{min-width:min(100%,17rem)}
 .toneel{display:grid;gap:1.25rem;margin-top:1.25rem;padding:clamp(.75rem,2.5vw,2rem);background:var(--creme);border-radius:6px;font-size:1rem;line-height:1.45}
 .toneel>*{min-width:0}
 .toneel fieldset{min-width:0;margin:0;padding:0;border:0}
@@ -200,6 +204,13 @@ h3,dt{font-size:1.125rem;font-weight:600}
 @container (max-width:13rem){.etalage li span{display:none}.etalage p.menu{gap:0 .45rem;font-size:.75rem}.balkje{gap:.1rem}}
 .leeg:empty{display:none}
 .balkje{display:flex;gap:.2rem}.balkje i{flex:0 1 1.5rem;aspect-ratio:1;border:1px solid #6b7280;border-radius:50%}
+/* Tijdens het bouwen: de balk staat eerst op twee regels, de tester kiest en het bijschrift zegt wat er gebeurt */
+.balkje.breed{display:grid;grid-template-columns:repeat(6,1.5rem);gap:.35rem 1rem}
+.balkje .aan{outline:3px solid var(--zwart);outline-offset:2px}
+.bouw .menu .aan{color:var(--zwart);font-weight:600;text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.bijschrift{min-height:2.4rem;padding:.45rem .75rem;border-left:4px solid var(--rand);background:var(--creme);font-size:1rem;font-weight:600}
+.bijschrift.fout{border-color:#b5382f}.bijschrift.goed{border-color:#1f6b3a}
+@media (max-width:55.99rem){.twee.bouw .winkel{order:-1}}
 /* Keuzes in de webshop: naam bij elke kleur, minstens 44 pixels hoog en breed */
 .etalage legend{padding:0;font-size:.875rem;color:var(--zacht)}
 .etalage fieldset>div{display:flex;flex-wrap:wrap;gap:.25rem;margin-top:.25rem}

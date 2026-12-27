@@ -9,6 +9,7 @@ Live: https://businessdatasolutions.github.io/site-new-build/
 - Voor wie de site is: `voor_wie` in beide taalbestanden, in drie regels. Staat naast het logo op elke pagina, behalve de 404.
 - Demo op de uitlegpagina: teksten onder `uitlegpagina.demo` in beide taalbestanden; producten, kleuren, kloktijden en de plek van de ideeën in de boom in `webshop.json`. De tijden zijn gemeten bij een echte bouw. Wijzig ze alleen na een nieuwe meting.
 - Vraag onder de casussen op de homepage ("Nu en Nieuw"): `c_vraag` in beide taalbestanden. De kleding en kleuren komen uit `webshop.json`; een nieuwe vorm vraagt ook een regel `.nunieuw .<vorm>` in `site.css`. De knop gaat naar de demo (`#demo` op de uitlegpagina).
+- Wat er in de webshop gebeurt terwijl de agents werken: `klok.spel` in `webshop.json` (klokseconde, kleur, afdeling, balk op twee regels, soort) met de zinnen in `demo.spel`. De melding op de plek van de knop staat in `demo.bezig`.
 - Kleding in de webshop: `bron/beeld/kleding/<vorm>.webp` (400 × 400, grijs, vrijstaand). De browser geeft elke foto haar kleur.
 - Personen in de demo: `bron/beeld/paspop/<naam>-<hoek>.webp` (480 × 860, 24 hoeken) en per kledingstuk een grijs beeld `<naam>-shirt-<hoek>.webp`, dat de browser kleurt. Staat er voor elke persoon ook `<naam>-broek-<hoek>.webp`, dan kan de bezoeker ook de broek kleuren.
 - Casus toevoegen: één blok onder `projecten` in beide taalbestanden, plus `bron/beeld/<id>.webp` (780 × 984) en `bron/beeld/casus-<id>.webp` (1200 × 900).

@@ -227,11 +227,11 @@ def webshopdemo(t, basis):
     """De demo met de webshop, plus de tekst die de bezoeker in eigen tempo leest tot en met Live. Zonder script staan er alleen de stappen."""
     d, w = t["uitlegpagina"]["demo"], json.loads((HIER / "webshop.json").read_text())
     stukken = [s for s in ("shirt", "broek") if all((HIER / f"bron/beeld/paspop/{p}-{s}-000.webp").exists() for p in w["personen"])]
-    if len(d["boom"]) != len(w["bladeren"]) or len(d["producten"]) != len(w["producten"]) or d["kleuren"].keys() != w["kleuren"].keys():
-        raise SystemExit(f"De demo ({t['taal']}) past niet bij webshop.json: ideeën, producten of kleuren")
+    if len(d["boom"]) != len(w["bladeren"]) or len(d["producten"]) != len(w["producten"]) or d["kleuren"].keys() != w["kleuren"].keys() or len(d["spel"]) != len(w["klok"]["spel"]):
+        raise SystemExit(f"De demo ({t['taal']}) past niet bij webshop.json: ideeën, producten, kleuren of spel")
     data = json.dumps(w | {"tekst": d, "basis": basis, "stukken": stukken, "knop": t["k_knop"]}, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
     html = (f'<script type="application/json">{data}</script><div class="speel" hidden><h3 class="stap" role="status"></h3>'
-            f'<p class="bediening"><button type="button" class="hoofd"></button><button type="button" class="volg pauze"></button><button type="button" class="volg resultaat">{e(d["resultaat"])}</button></p>'
+            f'<div class="bediening"><p class="wacht" hidden><i></i><span></span></p><button type="button" class="hoofd"></button><button type="button" class="volg pauze"></button><button type="button" class="volg resultaat">{e(d["resultaat"])}</button></div>'
             '<div class="toneel"></div></div>')
     return html, " ".join([*(d["stappen"][i] for i in (0, 1, 4, 5)), d["idee"][0], d["opdracht"]])
 

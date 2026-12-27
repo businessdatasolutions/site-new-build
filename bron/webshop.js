@@ -1,8 +1,8 @@
 // De demo op de uitlegpagina: negen stappen, één klok en één webshop. Teksten staan in tekst/<taal>.json, tijden en producten in webshop.json.
 const demo = document.querySelector('.demo');
 const d = JSON.parse(demo.querySelector('script').textContent), t = d.tekst, basis = d.basis;
-const vind = s => demo.querySelector(s), toneel = vind('.toneel'), kop = vind('.stap'), hoofd = vind('.hoofd'), rust = vind('.pauze'), over = vind('.resultaat');
-const stil = matchMedia('(prefers-reduced-motion: reduce)'), { tot, duur, lezen, opdracht, regels } = d.klok, kleuren = Object.keys(d.kleuren);
+const vind = s => demo.querySelector(s), toneel = vind('.toneel'), kop = vind('.stap'), hoofd = vind('.hoofd'), rust = vind('.pauze'), over = vind('.resultaat'), wacht = vind('.wacht');
+const stil = matchMedia('(prefers-reduced-motion: reduce)'), { tot, duur, lezen, opdracht, regels, spel } = d.klok, kleuren = Object.keys(d.kleuren);
 const DOC = regels[0][1], SNEL = tot / duur; // SNEL: zoveel seconden op de klok per echte seconde
 let stap, keuze, groep, verslag = false;
 
@@ -13,11 +13,11 @@ const stuk = (vorm, kleur) => `<div class="stof"><i style="--kleur:${d.kleuren[k
 const staal = k => `<i style="background:${d.kleuren[k]}"></i>`;
 const optie = (soort, naam, waarde, aan, inhoud) => `<label><input type="${soort}" name="${naam}" value="${waarde}"${aan ? ' checked' : ''}>${inhoud}</label>`;
 const groepje = (klasse, naam, inhoud) => `<fieldset class="${klasse}"><legend>${naam}</legend><div>${inhoud}</div></fieldset>`;
-function lijst() {
+function lijst(keus = keuze, afd = groep) {
   return d.producten.flatMap((p, i) => {
-    if (groep && p.groep !== groep) return [];
-    const toon = keuze.length ? p.kleuren.filter(k => keuze.includes(k)) : [p.kleuren[0]];
-    return toon.map(k => `<li>${stuk(p.vorm, k)}<span>${t.producten[i]}${keuze.length > 1 ? ` <small>${t.kleuren[k]}</small>` : ''}</span></li>`);
+    if (afd && p.groep !== afd) return [];
+    const toon = keus.length ? p.kleuren.filter(k => keus.includes(k)) : [p.kleuren[0]];
+    return toon.map(k => `<li>${stuk(p.vorm, k)}<span>${t.producten[i]}${keus.length > 1 ? ` <small>${t.kleuren[k]}</small>` : ''}</span></li>`);
   }).join('');
 }
 function winkel({ naam = t.winkel, balk = '', live = false, afdeling = true, inhoud = `<ul>${lijst()}</ul>` } = {}) {
@@ -44,6 +44,30 @@ function teken(s) {
   });
   const [van, tm] = regels[1], n = (s - van) / (tm - van) * kleuren.length;
   toneel.querySelectorAll('.balkje i').forEach((i, nr) => i.classList.toggle('weg', nr >= n));
+  speel(s);
+}
+
+/* Wat er in de webshop gebeurt terwijl de agents werken: de bouwer vult de balk, de tester klikt, de verbeteraar herstelt. */
+let scene;
+function speel(s) {
+  const bouw = toneel.querySelector('.bouw'), nr = spel.findLastIndex(([van]) => s >= van);
+  if (!bouw || nr < 0 || nr === scene) return;
+  scene = nr;
+  const [, kleur, afd, breed, soort] = spel[nr], ul = bouw.querySelector('.etalage ul'), balk = bouw.querySelector('.balkje'), bij = bouw.querySelector('.bijschrift');
+  ul.style.minHeight ||= `${ul.offsetHeight}px`; // zo verspringt de webshop niet als er minder kleding staat
+  ul.innerHTML = lijst(kleur ? [kleur] : [], afd);
+  balk.classList.toggle('breed', !!breed);
+  balk.querySelectorAll('i').forEach((i, n) => i.classList.toggle('aan', kleuren[n] === kleur));
+  bouw.querySelectorAll('.menu span').forEach((m, n) => m.classList.toggle('aan', n === afd));
+  bij.textContent = t.spel[nr];
+  bij.className = `bijschrift ${soort}`;
+}
+
+/* Op de plek van de knop staat wie er bezig is. De balk telt echte seconden en loopt dus door als de klok stilstaat om te lezen. */
+function meld(s) {
+  const wie = stap === 1 ? 0 : 1 + (stap === 2 ? 0 : regels.find(([, tm]) => s < tm)?.[2] ?? regels.at(-1)[2]), tekst = wacht.lastChild;
+  wacht.style.setProperty('--vul', Math.min(1, sec / lengte));
+  if (tekst.textContent !== t.bezig[wie]) tekst.textContent = t.bezig[wie];
 }
 
 /* De klok: telt echte seconden, alleen als de demo in beeld is en niet op pauze staat. */
@@ -59,7 +83,9 @@ function tik(nu) {
   if (s >= 0 && stap === 1) ga(2);
   if (s >= doc + lezen && stap === 2) ga(3);
   if (sec >= lengte) return ga(4);
-  if (s >= 0) teken(s < doc ? s * SNEL : Math.max(DOC, (s - lezen) * SNEL));
+  const klok = s < doc ? s * SNEL : Math.max(DOC, (s - lezen) * SNEL);
+  if (s >= 0) teken(klok);
+  meld(klok);
   requestAnimationFrame(tik);
 }
 function start() {
@@ -126,7 +152,7 @@ const beeldvan = [
   () => idee(0) + winkel(),
   opdrachtblok,
   () => opdrachtblok() + `<div class="werk">${klokje()}<dl class="doc">${t.doc.map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('')}</dl></div>`,
-  () => `<div class="twee bouw"><div class="werk">${klokje()}${banen()}</div>${winkel({ balk: balkje(0) })}</div>`,
+  () => `<div class="twee bouw"><div class="werk">${klokje()}${banen()}</div>${winkel({ balk: balkje(0) + '<p class="bijschrift"></p>' })}</div>`,
   () => (verslag ? `<div class="werk verslag">${klokje()}${banen()}</div>` : '') + `<div class="twee">${winkel({ naam: t.nu })}${winkel({ naam: t.nieuw, balk: balkje(10) })}</div>`,
   () => live(false),
   () => idee(1) + live(true),
@@ -137,7 +163,7 @@ function ga(n) {
   const wissel = () => {
     const opKnop = [rust, over].includes(document.activeElement), vanzelf = n > 0 && n < 4;
     if (n === 0) { keuze = []; groep = 0; verslag = false; wie = 'chloe'; hoek = 0; kleding = structuredClone(d.personen); }
-    stap = n; loopt = loopt && vanzelf;
+    stap = n; scene = -1; loopt = loopt && vanzelf;
     demo.dataset.stap = n + 1;
     kop.textContent = t.stappen[n];
     toneel.innerHTML = beeldvan[n]();
@@ -145,7 +171,8 @@ function ga(n) {
     if (n === 7) verf();
     if (n === 6) lagen(0); // de volgende stap staat dan meteen klaar
     if (n === 7) new Image().src = `${basis}beeld/ideeenboom.webp`;
-    hoofd.hidden = vanzelf; rust.hidden = over.hidden = !vanzelf;
+    if (n === 1) meld(0);
+    hoofd.hidden = vanzelf; wacht.hidden = !vanzelf; rust.hidden = over.hidden = !vanzelf;
     hoofd.textContent = t.knoppen[n]; rust.textContent = pauze ? t.verder : t.pauze;
     if (n === 1) rust.focus({ preventScroll: true });
     if (opKnop && !vanzelf) hoofd.focus({ preventScroll: true });
